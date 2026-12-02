@@ -48,7 +48,6 @@
           { id: 'c1124', label: '11 月 24 日（二）23:59' },
           { id: 'c1127', label: '11 月 27 日（五）13:00' },
           { id: 'c1127b', label: '11 月 27 日（五）21:59' },
-          { id: 'c1129a', label: '11 月 29 日（日）21:59' },
           { id: 'c1207', label: '12 月 7 日（一）17:00' },
           { id: 'c-review', label: '逾期待处理' },
           { id: 'ctbd', label: '具体日期待确认' },
@@ -157,10 +156,6 @@
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
 
       // ── 课程作业
-      { id: 'c-3405a2b', g: 'course', s: 'c1129a', due: '2026-11-29T21:59:00+08:00', short: '设计思维',
-        title: 'Design Thinking III · A2 Part B Individual Reflective Report', meta: '个人，5%', flag: '已完成初稿，未提交',
-        desc: '待小组稿完成后，补上个人反思与小组成果的关联，再提交。约 500 字（±10%）。',
-        links: [{ t: '个人提交', u: 'https://learn.jcu.edu.au/ultra/courses/_186997_1/assessment/_9756250_1/overview?courseId=_186997_1' }] },
       { id: 'c-3403exam', g: 'course', s: 'c1207', due: '2026-12-07T17:00:00+08:00', dueText: '12 月 7 日（一）17:00', short: '数据挖掘',
         title: 'Data Mining · 期末考试', meta: '个人，40%', hot: true, flag: '闭卷',
         desc: '2 小时校内 Respondus 机考，CP3403 考场 A2-09、B2-04、B2-05。Section A 70 道单选（每题 1 分），Section B 5 道简答（每题 4 分）。范围：第 1–9 讲 + Practical 2、4。会考 mean、variance、min-max、z-score、Euclidean / Manhattan 距离、lift。只能带笔。',
