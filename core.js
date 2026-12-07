@@ -223,10 +223,79 @@
     t.style.height = 'auto';
     t.style.height = t.scrollHeight + 2 + 'px';
   }
+  const foldKey = 'todo-collapsed-panels-v1';
+  let collapsed;
+  try {
+    collapsed = new Set(JSON.parse(localStorage.getItem(foldKey)));
+  } catch {
+    collapsed = new Set();
+  }
+
+  function setExpanded(button, open) {
+    const id = button.getAttribute('aria-controls');
+    document.getElementById(id).inert = !open;
+    button.setAttribute('aria-expanded', String(open));
+  }
+
+  function toggleFold(button, open) {
+    setExpanded(button, open);
+    const id = button.getAttribute('aria-controls');
+    if (open) collapsed.delete(id);
+    else collapsed.add(id);
+    try { localStorage.setItem(foldKey, JSON.stringify([...collapsed])); } catch {}
+  }
+
+  // 展开 el 所在的折叠面板（el 是分组时连同它自己的面板），返回是否真的展开了什么。
+  function reveal(el) {
+    const panels = [];
+    const own = el.matches('.group') && el.querySelector('[data-fold-heading] .fold-button');
+    if (own) panels.push(document.getElementById(own.getAttribute('aria-controls')));
+    for (let panel = el.closest('.fold-panel'); panel; panel = panel.parentElement.closest('.fold-panel')) panels.push(panel);
+    const closed = panels.filter((panel) => panel && panel.inert);
+    closed.forEach((panel) => toggleFold(document.querySelector(`[aria-controls="${panel.id}"]`), true));
+    // 锚点的位置取决于这些面板的最终高度，直接跳到过渡结束。
+    closed.forEach((panel) => panel.getAnimations({ subtree: true }).forEach((animation) => animation.finish()));
+    return closed.length > 0;
+  }
+
+  function hashTarget(hash) {
+    try { return document.getElementById(decodeURIComponent(hash.slice(1))); } catch { return null; }
+  }
+
+  function initFolds() {
+    document.querySelectorAll('.fold-button').forEach((b) => setExpanded(b, !collapsed.has(b.getAttribute('aria-controls'))));
+    const first = hashTarget(location.hash);
+    if (first) { reveal(first); first.scrollIntoView({ block: 'start', behavior: 'instant' }); }
+    window.addEventListener('hashchange', () => {
+      const el = hashTarget(location.hash);
+      if (el && reveal(el)) el.scrollIntoView({ block: 'start' });  // 没展开东西就让浏览器照常平滑滚动
+    });
+    document.addEventListener('click', (event) => {
+      const anchor = event.target.closest('a');
+      if (anchor) {
+        if (!anchor.hasAttribute('data-goto') && anchor.getAttribute('href')?.startsWith('#') && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+          const target = hashTarget(anchor.hash);
+          if (target) reveal(target);
+        }
+        return;
+      }
+      const heading = event.target.closest('[data-fold-heading]');
+      if (!heading) return;
+      const button = heading.querySelector('.fold-button');
+      toggleFold(button, button.getAttribute('aria-expanded') === 'false');
+      button.classList.remove('bounce');
+      void button.offsetWidth;
+      button.classList.add('bounce');
+    });
+    document.body.offsetHeight;
+    document.body.classList.add('folds-ready');
+  }
+
   function flash(id) {
     const el = document.getElementById(id);
     if (!el) return;
-    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    reveal(el);
+    el.scrollIntoView({ behavior: 'auto', block: el.matches('.group') ? 'start' : 'center' });
     el.classList.remove('flash');
     void el.offsetWidth;
     el.classList.add('flash');
@@ -280,6 +349,7 @@
     sync();
     if (onChange) subs.push(onChange);
     if (onChange) onChange('init');
+    initFolds();  // 放最后：首次按 hash 滚动要用填完内容后的高度
   }
 
   window.TC = {
