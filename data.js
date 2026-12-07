@@ -10,48 +10,21 @@
     tzNote: '时间为新加坡时间（UTC+8）。',
     sourceFile: '/Users/zhangjunqiu/Desktop/知行合一/Background/Todo.md',
     repo: 'ZhangJunQiu-Alan/todo',  // 「提交到 GitHub」把决策开成这个仓库的 Issue
-    focus: 'c-3403exam',  // 仪表盘黑色块显示「离它截止还有几天」的任务 id
+    focus: 'p-ielts',  // 仪表盘黑色块显示「离它截止还有几天」的任务 id
 
     groups: [
       {
-        id: 'exam', name: '期末冲刺 · 12 月 1–7 日', short: '冲刺', en: 'Exam Sprint', color: 'ink',
-        dueNote: 'CP3403 期末考试 · 2026 年 12 月 7 日（一）17:00',
-        window: { to: '2026-12-07T17:00:00+08:00', label: '期末冲刺 → CP3403 考试（12 月 7 日 17:00）' },
-        note: '每天学 12 小时：CP3403 8.5 小时、雅思 2 小时、求职 1.5 小时。时间表（12 月 2–6 日）：08:00–08:30 雅思词汇 → 08:30–12:00 CP3403 导图对照课件 → 13:00–15:30 NotebookLM 测验和错题 → 15:45–17:45 计算题、Prac、简答 → 19:00–20:30 雅思专项 → 20:30–22:00 求职 → 22:00–22:30 默写当天的 Quick Exam Hooks。每一讲都走一遍：XMind 导图 → 对照课件 PDF → NotebookLM 出题 → 错题标回导图。',
+        id: 'next', name: '求职与雅思', short: '主线', en: 'Job Hunt & IELTS', color: 'ink',
+        note: '接下来我的主要任务是找 internship 或者是工作以及考雅思准备。（2026-12-08）',
         links: [
-          { t: '考试信息与课堂练习（OCR）', f: DRIVE + '/CP3403_Data Mining/Exam/00_期末考试信息与课堂练习_OCR.md' },
-          { t: '复习路线与 NotebookLM 出题指南', f: DRIVE + '/CP3403_Data Mining/Exam/01_复习路线与NotebookLM指南.md' },
-          { t: 'XMind 导图（第 1–9 讲、Prac 2、4）', f: DRIVE + '/CP3403_Data Mining/02_References/MindMap' },
-          { t: 'NotebookLM 资料包', f: DRIVE + '/CP3403_Data Mining/Exam/NotebookLM_Sources' },
-          { t: 'NotebookLM', u: 'https://notebooklm.google.com/' },
+          { t: '岗位筛选与面试准备', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/岗位筛选' },
           { t: '雅思备考档案', f: '/Users/zhangjunqiu/Desktop/雅思备考/记录/档案.md' },
         ],
-        sections: [
-          { id: 'x1201', label: '12 月 1 日（二）晚上 · 准备 + 第 1 讲' },
-          { id: 'x1202', label: '12 月 2 日（三）· 第 2、3 讲 + Prac 2' },
-          { id: 'x1203', label: '12 月 3 日（四）· 第 4、5 讲 + Prac 4' },
-          { id: 'x1204', label: '12 月 4 日（五）· 第 6、7 讲' },
-          { id: 'x1205', label: '12 月 5 日（六）· 第 8、9 讲' },
-          { id: 'x1206', label: '12 月 6 日（日）· 全真模拟' },
-          { id: 'x1207', label: '12 月 7 日（一）· 考试日' },
-        ],
+        sections: [{ id: 'job', label: '求职' }, { id: 'ielts', label: '雅思' }],
       },
       {
         id: 'life', name: '个人项目与考试', short: '个人', en: 'Projects & Exam', color: 'red',
         sections: [{ id: 'life', label: '' }],
-      },
-      {
-        id: 'course', name: '课程作业 · 2026 TR3', short: '课程', en: 'Coursework · TR3', color: 'blue',
-        note: '作业截止信息来自 LearnJCU 核对记录和 Design Sprint 提交指南。',
-        links: [{ t: '四门课的官方说明、评分表和模板', f: DRIVE + '/Assessment_资料索引.md' }],
-        sections: [
-          { id: 'c1124', label: '11 月 24 日（二）23:59' },
-          { id: 'c1127', label: '11 月 27 日（五）13:00' },
-          { id: 'c1127b', label: '11 月 27 日（五）21:59' },
-          { id: 'c1207', label: '12 月 7 日（一）17:00' },
-          { id: 'c-review', label: '逾期待处理' },
-          { id: 'ctbd', label: '具体日期待确认' },
-        ],
       },
       {
         id: 'game', name: '游戏 V1 · 诸界余烬', short: '游戏', en: 'Game · Embers of the Realms', color: 'yellow',
@@ -82,64 +55,15 @@
     ],
 
     tasks: [
-      // ── 期末冲刺（2026-12-01 Claude 排的复习计划）
-      { id: 'x-1201-setup', g: 'exam', s: 'x1201', due: '2026-12-01T23:00:00+08:00', short: '导图准备', code: 'CP3403',
-        title: 'CP3403 · 打开导图、建 NotebookLM、复习第 1 讲',
-        desc: '19:45–20:15 在 XMind 打开 `02_References/MindMap` 里的 11 张导图，确认都能打开。20:15–21:00 按指南第 2 节建 NotebookLM 笔记本，上传 `Exam/NotebookLM_Sources` 全部文件。21:00–22:30 第 1 讲（导论）：导图回忆 → 对照课件 → NotebookLM 出 10 道题。22:30–23:00 看一遍 `00_期末考试信息与课堂练习_OCR.md`。' },
-
-      { id: 'x-1202-dm', g: 'exam', s: 'x1202', due: '2026-12-02T22:30:00+08:00', short: '第 2–3 讲', code: 'CP3403',
-        title: 'CP3403 · 第 2 讲预处理 + Prac 2 → 第 3 讲关联规则',
-        desc: '08:30–12:00 第 2 讲导图对照课件（均值、中位数、方差、箱线图、分箱、min-max、z-score、PCA）。13:00–15:30 第 2 讲 NotebookLM 测验 + Prac 2 导图。15:45–17:45 第 3 讲导图对照课件（support、confidence、lift、Apriori、向下闭合、强规则），手算课堂练习的 Soda / Chips 题。22:00–22:30 第 3 讲测验 20 题，默写两讲的 Quick Exam Hooks。' },
-      { id: 'x-1202-ielts', g: 'exam', s: 'x1202', due: '2026-12-02T20:30:00+08:00', short: '雅思听力', code: '雅思',
-        title: '雅思 · 词汇 + 听力',
-        desc: '08:00–08:30 学术词汇。19:00–20:30 剑桥真题听力 Section 3、4 各一篇，对答案后精听错题，用 `/ielts-listening` 分析错因和同义替换。' },
-      { id: 'x-1202-job', g: 'exam', s: 'x1202', due: '2026-12-02T22:00:00+08:00', short: '求职目标', code: '求职',
-        title: '求职 · 确定目标岗位和公司清单',
-        desc: '20:30–22:00 选 2–3 类目标岗位，在 LinkedIn、MyCareersFuture 上各看 10 条招聘，把常见技能要求整理成一张表，列出 15 家目标公司。' },
-
-      { id: 'x-1203-dm', g: 'exam', s: 'x1203', due: '2026-12-03T22:30:00+08:00', short: '第 4–5 讲', code: 'CP3403',
-        title: 'CP3403 · 第 4 讲分类 + Prac 4 → 第 5 讲分类（下）',
-        desc: '08:30–12:00 第 4 讲导图对照课件（1R、决策树与信息增益、混淆矩阵、sensitivity / specificity / precision / recall）。13:00–15:30 第 4 讲测验 + Prac 4 导图（过拟合、训练集与测试集）。15:45–17:45 第 5 讲导图对照课件（朴素贝叶斯、神经网络、SVM、KNN、三分类混淆矩阵）。22:00–22:30 第 5 讲测验，默写两讲的 Quick Exam Hooks。' },
-      { id: 'x-1203-ielts', g: 'exam', s: 'x1203', due: '2026-12-03T20:30:00+08:00', short: '雅思阅读', code: '雅思',
-        title: '雅思 · 词汇 + 阅读',
-        desc: '08:00–08:30 学术词汇。19:00–20:30 剑桥真题阅读一篇 Passage（限时 20 分钟），订正后用 `/ielts-reading` 拆同义替换和 T / F / NG 逻辑。' },
-
-      { id: 'x-1204-dm', g: 'exam', s: 'x1204', due: '2026-12-04T22:30:00+08:00', short: '第 6–7 讲', code: 'CP3403',
-        title: 'CP3403 · 第 6 讲聚类 → 第 7 讲聚类（下）',
-        desc: '08:30–12:00 第 6 讲导图对照课件（k-means 与 k-medoids 步骤、Euclidean / Manhattan / Minkowski、二元和序数变量的相异度、标准化）。13:00–15:30 第 6 讲测验 + 计算题专练（距离判断最近中心）。15:45–17:45 第 7 讲导图对照课件（AGNES / DIANA、single / complete / average link、树状图、WCSS 与肘部法则、DBSCAN）。22:00–22:30 第 7 讲测验，默写两讲的 Quick Exam Hooks。' },
-      { id: 'x-1204-ielts', g: 'exam', s: 'x1204', due: '2026-12-04T20:30:00+08:00', short: '雅思写作', code: '雅思',
-        title: '雅思 · 词汇 + 写作 Task 2',
-        desc: '08:00–08:30 学术词汇。19:00–20:30 限时 40 分钟写一篇 Task 2，用 `/ielts-writing` 批改，按批改重写一段。' },
-      { id: 'x-1204-job', g: 'exam', s: 'x1204', due: '2026-12-04T22:00:00+08:00', short: '简历', code: '求职',
-        title: '求职 · 更新简历',
-        desc: '20:30–22:00 按 12 月 2 日整理的技能表改简历，放进 CP3403 数据挖掘项目、移动应用和作品集，导出 PDF。' },
-
-      { id: 'x-1205-dm', g: 'exam', s: 'x1205', due: '2026-12-05T22:30:00+08:00', short: '第 8–9 讲', code: 'CP3403',
-        title: 'CP3403 · 第 8 讲数据仓库 → 第 9 讲文本挖掘',
-        desc: '08:30–12:00 第 8 讲导图对照课件（OLTP vs OLAP、星型 / 雪花模型、数据立方体、上卷 / 下钻 / 切片）。13:00–15:30 第 8 讲测验。15:45–17:45 第 9 讲导图对照课件（文本预处理、词袋、TF-IDF、cosine 相似度、朴素贝叶斯文本分类、情感分析）。22:00–22:30 第 9 讲测验，默写两讲的 Quick Exam Hooks。' },
-      { id: 'x-1205-ielts', g: 'exam', s: 'x1205', due: '2026-12-05T20:30:00+08:00', short: '雅思口语', code: '雅思',
-        title: '雅思 · 词汇 + 口语',
-        desc: '08:00–08:30 学术词汇。19:00–20:30 用 `/ielts-speaking` 做一组 Part 2 话题和万能故事，录音练两遍 Part 2 + Part 3。' },
-      { id: 'x-1205-job', g: 'exam', s: 'x1205', due: '2026-12-05T22:00:00+08:00', short: '投递', code: '求职',
-        title: '求职 · 更新 LinkedIn，投 5 份',
-        desc: '20:30–22:00 LinkedIn 头像、标题、经历和简历对齐，加上作品集链接，然后从目标公司清单里投 5 份。' },
-
-      { id: 'x-1206-confirm', g: 'exam', s: 'x1206', due: '2026-12-06T12:00:00+08:00', short: '考试确认', code: 'CP3403',
-        title: '确认考试要不要带自己的电脑',
-        desc: '期中考试要求带电脑和充电器，期末只写了「只能带笔」。在 LearnJCU 公告或问老师确认；要带的话，装好或更新 Respondus LockDown Browser，电脑充满电。' },
-      { id: 'x-1206-dm', g: 'exam', s: 'x1206', due: '2026-12-06T22:30:00+08:00', short: '全真模拟', code: 'CP3403',
-        title: 'CP3403 · 全真模拟和订正',
-        desc: '08:30–12:00 公式速查表里的题全部手算一遍，再重看正确率最低的两讲。13:00–15:00 NotebookLM 全真模拟（指南 3.6：70 道单选 + 5 道简答，计时 2 小时）。15:15–17:45 逐题订正，错题记进错题本，回导图补标记。22:00–22:30 只看错题本。' },
-      { id: 'x-1206-ielts', g: 'exam', s: 'x1206', due: '2026-12-06T20:30:00+08:00', short: '雅思听力', code: '雅思',
-        title: '雅思 · 词汇 + 听力',
-        desc: '08:00–08:30 学术词汇。19:00–20:30 一套完整听力 Section 1–4（30 分钟），订正并精听错题。' },
-      { id: 'x-1206-job', g: 'exam', s: 'x1206', due: '2026-12-06T22:00:00+08:00', short: '投递', code: '求职',
-        title: '求职 · 再投 5 份，准备面试故事',
-        desc: '20:30–22:00 投 5 份；用 STAR 写 3 个面试故事（团队项目、解决难题、学新技术）。' },
-
-      { id: 'x-1207-dm', g: 'exam', s: 'x1207', due: '2026-12-07T15:00:00+08:00', short: '考前复习', code: 'CP3403',
-        title: 'CP3403 · 考前最后复习',
-        desc: '08:30–12:00 错题本 + 第 1–9 讲的 Quick Exam Hooks。13:00–15:00 公式速查表自测、课堂练习再做一遍。15:00 停止复习，吃饭休息。16:15 到考场（A2-09、B2-04、B2-05 其中一间，提前查好自己在哪间）。' },
+      // ── 求职与雅思（2026-12-08 起的主线）
+      { id: 'p-job', g: 'next', s: 'job', short: '求职', code: '求职',
+        title: '找 internship 或者是工作' },
+      { id: 'p-ielts', g: 'next', s: 'ielts', short: '雅思', due: '2027-02-09T00:00:00+08:00', dueText: '2027 年 2 月 9 日前',
+        title: '参加一次雅思考试', desc: '确定考试类别和场次，完成报名并参加考试。具体考试日期待定。', dec: ['d-ielts'] },
+      { id: 'p-ielts-mock', g: 'next', s: 'ielts', short: '雅思模考', due: '2026-11-17T23:59:00+08:00', dueText: '2026 年 11 月 17 日（今天）', owner: '你',
+        title: '雅思模考：一套剑桥真题（机考形式）',
+        desc: '在电脑上按顺序做：听力 30 分钟 → 阅读 60 分钟 → 写作 60 分钟（Task 1 20 分钟，Task 2 40 分钟）。口语用语音 AI 模拟一轮并录音。做完把答案、标准答案和作文交给 Claude 分析。',
+        links: [{ t: '备考档案', f: '/Users/zhangjunqiu/Desktop/雅思备考/记录/档案.md' }] },
 
       // ── 个人项目与考试
       { id: 'p-game', g: 'life', s: 'life', short: '游戏 V1', due: '2026-11-16T00:00:00+08:00', dueText: '2026 年 11 月 16 日前',
@@ -147,19 +71,7 @@
         links: [{ t: '游戏待办明细', a: '#group-game' }], dec: ['d-v1'] },
       { id: 'p-site', g: 'life', s: 'life', short: '作品集', due: '2026-11-20T00:00:00+08:00', dueText: '2026 年 11 月 20 日前',
         title: '个人作品集网站', desc: '整理要展示的项目，完成网站开发，检查桌面端、移动端和项目链接。', dec: ['d-portfolio'] },
-      { id: 'p-ielts', g: 'life', s: 'life', short: '雅思', due: '2027-02-09T00:00:00+08:00', dueText: '2027 年 2 月 9 日前',
-        title: '参加一次雅思考试', desc: '确定考试类别和场次，完成报名并参加考试。具体考试日期待定。', dec: ['d-ielts'] },
-      { id: 'p-ielts-mock', g: 'life', s: 'life', short: '雅思模考', due: '2026-11-17T23:59:00+08:00', dueText: '2026 年 11 月 17 日（今天）', owner: '你',
-        title: '雅思模考：一套剑桥真题（机考形式）',
-        desc: '在电脑上按顺序做：听力 30 分钟 → 阅读 60 分钟 → 写作 60 分钟（Task 1 20 分钟，Task 2 40 分钟）。口语用语音 AI 模拟一轮并录音。做完把答案、标准答案和作文交给 Claude 分析。',
-        links: [{ t: '备考档案', f: '/Users/zhangjunqiu/Desktop/雅思备考/记录/档案.md' }] },
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
-
-      // ── 课程作业
-      { id: 'c-3403exam', g: 'course', s: 'c1207', due: '2026-12-07T17:00:00+08:00', dueText: '12 月 7 日（一）17:00', short: '数据挖掘',
-        title: 'Data Mining · 期末考试', meta: '个人，40%', hot: true, flag: '闭卷',
-        desc: '2 小时校内 Respondus 机考，CP3403 考场 A2-09、B2-04、B2-05。Section A 70 道单选（每题 1 分），Section B 5 道简答（每题 4 分）。范围：第 1–9 讲 + Practical 2、4。会考 mean、variance、min-max、z-score、Euclidean / Manhattan 距离、lift。只能带笔。',
-        links: [{ t: '复习计划', a: '#group-exam' }, { t: '考试信息与课堂练习', f: DRIVE + '/CP3403_Data Mining/Exam/00_期末考试信息与课堂练习_OCR.md' }] },
 
       // ── 游戏：03 核心战斗
       { id: 'g-tripo', g: 'game', s: 'g-s03', title: 'Tripo Pro 自动续费', owner: '你', short: 'Tripo 续费',
