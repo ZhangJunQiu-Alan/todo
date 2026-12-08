@@ -61,8 +61,6 @@
         title: 'Boss 直聘 / 猎聘投递' },
       { id: 'p-job-mcf', g: 'next', s: 'job', short: 'MCF',
         title: 'MyCareersFuture 上的职位要 Singpass 登录，还没投投递,审核一下' },
-      { id: 'p-primoria-issues', g: 'next', s: 'job', short: 'Primoria issue',
-        title: 'Primoria 还有 6 个开着的 issue（#56–#62），大多是新功能看看做完了没有' },
       { id: 'p-job-jobstreet', g: 'next', s: 'job', short: 'JobStreet',
         title: '继续job street公司投递' },
       { id: 'p-job-maxify', g: 'next', s: 'job', short: 'Maxify', due: '2026-12-10T18:00:00+08:00', dueText: '2026 年 12 月 10 日 18:00',
