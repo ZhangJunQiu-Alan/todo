@@ -1,5 +1,5 @@
 // 待办网页的全部内容，也是唯一数据源。字段说明和写入规则见同目录 AGENTS.md，改完运行 node check.js。
-// 来源：../Todo.md（2026-11-09 全部收进来）；游戏分组来自 无限恐怖/docs/待办.md（2026-11-19 按房间制重写后同步）。
+// 来源：../Todo.md（2026-11-09 全部收进来）；游戏分组来自 无限恐怖/docs/待办.md（2026-12-08 删掉旧割草玩法后同步）。
 (function () {
   const DRIVE = '{drive}/Course';  // {drive} 在本机的 local.js 里解析，真实路径不进仓库
   const REPO = '/Users/zhangjunqiu/Desktop/无限恐怖';
@@ -30,7 +30,7 @@
         id: 'game', name: '游戏 V1 · 诸界余烬', short: '游戏', en: 'Game · Embers of the Realms', color: 'yellow',
         dueNote: 'V1 截止 · 2026 年 11 月 16 日前',
         window: { to: '2026-11-16T00:00:00+08:00', label: '游戏待办 → V1（11 月 16 日前导出）' },
-        note: '来自 `无限恐怖/docs/待办.md`（2026-11-19 同步）。2026-11-19 起游戏从割草玩法改为哈迪斯式的房间制：一局连打北欧三关、每关 15 个房间，手动瞄准，角色改实时 3D，不再做像素素材。代码里还是旧玩法，按开发阶段 03–07 逐步换掉。做完的直接删掉，证据在 `assets/source/` 和 Git 历史里。',
+        note: '来自 `无限恐怖/docs/待办.md`（2026-12-08 同步）。旧的割草玩法 2026-12-08 已从代码里删掉（旧代码在 tag `legacy-survivors`），现在只剩房间制：斜俯视动作肉鸽，一局连打北欧三关、每关 15 个房间，手动瞄准，实时 3D 角色。能玩的目前只有冻石庭院一间房。**推荐顺序**：① 验收剑士 10 把武器 → ② 用灰盒把一关 15 间跑通 → ③ 八神改成动作祝福 → ④ 宝箱和经验数值 → ⑤ 精英房和 Boss → ⑥ 再逐间铺手绘美术。做完的直接删掉，证据在 `assets/source/` 和 Git 历史里。',
         links: [
           { t: '武器、套装、词头与词缀设计稿', u: DESIGN },
           { t: '装备系统草案', f: REPO + '/docs/装备系统草案/index.html' },
@@ -45,7 +45,6 @@
           { id: 'g-s06', label: '06 · 扩展北欧三关' },
           { id: 'g-s07', label: '07 · 整体打磨' },
           { id: 'g-artui', label: '美术与界面' },
-          { id: 'g-eng', label: '工程' },
           { id: 'g-decide', label: '装备系统 · 等你定的' },
           { id: 'g-code', label: '装备系统 · Claude（代码）' },
           { id: 'g-tbd', label: '待定的设计和数值' },
@@ -68,43 +67,54 @@
       // ── 个人项目与考试
       { id: 'p-game', g: 'life', s: 'life', short: '游戏 V1', due: '2026-11-16T00:00:00+08:00', dueText: '2026 年 11 月 16 日前',
         title: '游戏 V1', desc: '定下 V1 的玩法与开发范围，完成开发、试玩检查，并导出一个可玩的版本。',
-        links: [{ t: '游戏待办明细', a: '#group-game' }], dec: ['d-v1'] },
+        links: [{ t: '游戏待办明细', a: '#group-game' }], dec: ['d-v1', 'd-v1date'] },
       { id: 'p-site', g: 'life', s: 'life', short: '作品集', due: '2026-11-20T00:00:00+08:00', dueText: '2026 年 11 月 20 日前',
         title: '个人作品集网站', desc: '整理要展示的项目，完成网站开发，检查桌面端、移动端和项目链接。', dec: ['d-portfolio'] },
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
 
-      // ── 游戏：03 核心战斗
+      // ── 游戏：03 核心战斗（收尾）
+      { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 等你验收',
+        desc: '太刀以外的 10 把已用 Blender 脚本建模，挂在右手、左腰、背后等挂点（2026-12-08 提交）。两个验收网页：每把的侧视图和穿在剑士身上的正背面；设定图和每把在 3D 里的招式方案。',
+        links: [{ t: '武器 3D 验收', f: REPO + '/docs/剑士武器3D验收/index.html' }, { t: '设定图和招式方案', f: REPO + '/docs/剑士武器方案/index.html' }] },
+      { id: 'g-kit', g: 'game', s: 'g-s03', title: '庭院里拿主神空间选的武器出招', owner: 'Claude',
+        desc: '武器验收通过后做：去掉庭院固定太刀的设置，选哪把就拿哪把，各武器的招式按方案在 3D 里调好。' },
       { id: 'g-tripo', g: 'game', s: 'g-s03', title: 'Tripo Pro 自动续费', owner: '你', short: 'Tripo 续费',
         due: '2026-12-18T00:00:00+08:00', dueText: '2026 年 12 月 18 日前（以 Tripo 账单上的续费日为准）',
         desc: '2026-11-19 订了 Pro 3k 按月，首月 $14，之后每月 $20。教育认证批下来、或者模型下完暂时不用时，在扣费前取消续费。' },
-      { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: 'Claude', flag: '太刀已完成',
-        desc: '角色身体不带武器，武器挂在右手和左腰挂点。太刀已在 Blender 里建模并换进游戏（2026-11-20 验收通过），其余 10 把照同样的坐标做。' },
 
-      // ── 游戏：04 房间推进
-      { id: 'g-rooms', g: 'game', s: 'g-s04', title: '房间切换和一关 15 间的编排', owner: 'Claude',
-        desc: '清房开门、进入下一间、回头路关闭。Boss 固定第 15 间，前 14 间按类型数量随机排序。' },
+      // ── 游戏：04 房间推进（下一步的重点）
+      { id: 'g-rooms', g: 'game', s: 'g-s04', title: '房间切换和一关 15 间的编排', owner: 'Claude', flag: '② 下一步',
+        desc: '先用灰盒（简单几何体，沿用庭院的镜头、碰撞和战斗）做 3–4 种房间布局，把一关从第 1 间打到第 15 间跑通，再逐间换成手绘。清房开门、进入下一间、回头路关闭；Boss 固定第 15 间，前 14 间按类型数量随机排序。' },
+      { id: 'g-boons', g: 'game', s: 'g-s04', title: '八位神改写成动作祝福', owner: 'Claude', flag: '③',
+        desc: '房间制手感的核心：现在神术还是旧的自动释放。改成附着在普通攻击、特殊攻击、冲刺、大招上，或不占动作的被动。Claude 出稿，你审。',
+        links: [{ t: '局内成长与信仰', f: REPO + '/docs/局内成长与信仰.md' }] },
+      { id: 'g-chest', g: 'game', s: 'g-s04', title: '清房宝箱掉装备', owner: '你', flag: '④',
+        desc: '冻石庭院清房后已经会出一个宝箱（2026-12-08 删旧玩法时接上，从当前章节的装备池里掉，不重复掉已有的）。各类房间宝箱的品质和数量还要你定。', dec: ['d-chest'] },
+      { id: 'g-points', g: 'game', s: 'g-s04', title: '奖励点改成按房间给', owner: 'Claude', flag: '④',
+        desc: '旧版按存活分钟给奖励点，已随割草玩法删掉；现在清房只掉装备、不给奖励点，主神空间的永久强化暂时没有新收入。按房间重新定：普通房、精英房、Boss 各给多少，和经验一起调。Claude 出稿，你审。' },
+      { id: 'g-xp', g: 'game', s: 'g-s04', title: '经验和等级按 45 个房间重调', owner: 'Claude', flag: '④',
+        desc: '经验量、成型和觉醒时间、稀有度随房间数提升的数值。' },
+      { id: 'g-miniboss', g: 'game', s: 'g-s04', title: '小 Boss 放进精英挑战房', owner: 'Claude', flag: '⑤',
+        desc: '旧的按时间刷 Boss 已随割草玩法删掉（招式在 tag `legacy-survivors` 里可查）。斯库尔、哈提做精英挑战房的守卫，赫列姆做第 15 间的大 Boss，都要 3D 化。' },
+      { id: 'g-roomtypes', g: 'game', s: 'g-s04', title: '其余房间类型的玩法', owner: 'Claude',
+        desc: '特殊战斗（陷阱、环境机制）、极限生存、契约试炼、商人与休整。灰盒一关跑通后逐类做。',
+        links: [{ t: '游戏设定 · 房间类型', f: REPO + '/docs/游戏设定.md' }] },
       { id: 'g-mmap', g: 'game', s: 'g-s04', title: '路线总览地图（按 M）',
         desc: '15 个房间的路径图，房间类型图标、走过/当前/未到三种状态，打开时暂停。图标样式和信息量要设计。',
         links: [{ t: '地图设计', f: REPO + '/docs/地图设计.md' }] },
-      { id: 'g-chest', g: 'game', s: 'g-s04', title: '清房宝箱掉装备', owner: '你',
-        desc: '各类房间宝箱的品质和数量要你定。', dec: ['d-chest'] },
-      { id: 'g-xp', g: 'game', s: 'g-s04', title: '经验和等级按 45 个房间重调', owner: 'Claude',
-        desc: '经验量、成型和觉醒时间、稀有度随房间数提升的数值。' },
-      { id: 'g-boons', g: 'game', s: 'g-s04', title: '八位神改写成动作祝福', owner: 'Claude',
-        desc: '神术从自动释放改成附着在普通攻击、特殊攻击、冲刺、大招上，或不占动作的被动。Claude 出稿，你审。',
-        links: [{ t: '局内成长与信仰', f: REPO + '/docs/局内成长与信仰.md' }] },
-      { id: 'g-miniboss', g: 'game', s: 'g-s04', title: '小 Boss 放进精英挑战房', owner: 'Claude',
-        desc: '第 15 间只打大 Boss；代码里还是按时间刷三个 Boss。' },
       { id: 'g-units', g: 'game', s: 'g-s04', title: '距离数值按「身位」换算到新角色尺寸', owner: 'Claude',
         desc: '接入新角色时试玩调整。' },
 
       // ── 游戏：05 剧情系统
       { id: 'g-story', g: 'game', s: 'g-s05', title: '回忆水晶球、可跳过的主线 CG、永久图鉴',
+        desc: '章节 CG 已接进新流程：每个存档第一次出发时自动播放芬布尔之冬（可跳过），主神空间底部「回看剧情」可以重看。还差回忆水晶球，以及图鉴里 Boss 和其他敌人在房间制下的解锁条件。',
         links: [{ t: '游戏设定', f: REPO + '/docs/游戏设定.md' }] },
 
       // ── 游戏：06 扩展北欧三关
       { id: 'g-levels', g: 'game', s: 'g-s06', title: '三关各 15 个房间的题材和布局',
         links: [{ t: '地图设计', f: REPO + '/docs/地图设计.md' }] },
+      { id: 'g-roster', g: 'game', s: 'g-s06', title: '芬布尔之冬的敌人名单和 3D 化', owner: '你',
+        desc: '房间里现在只有尸鬼和冰霜精魂两种 3D 敌人，旧玩法的其他敌人已随割草玩法删掉。先定一关要几种敌人、各自的定位，再照尸鬼的流程做 3D。' },
       { id: 'g-atlas', g: 'game', s: 'g-s06', title: '更新房间图鉴', owner: 'Claude',
         desc: '里面还是 7 个房间、分岔选门的旧草案。', links: [{ t: '房间图鉴', f: REPO + '/docs/芬布尔之冬房间图鉴/index.html' }] },
 
@@ -129,10 +139,6 @@
         desc: '可以开工。', links: [{ t: '装备音效任务', f: REPO + '/docs/Codex_装备音效任务.md' }] },
       { id: 'g-mindmap', g: 'game', s: 'g-artui', title: '重画一版游戏思维导图',
         desc: '房间制文档都改完以后。' },
-
-      // ── 游戏：工程
-      { id: 'g-locale', g: 'game', s: 'g-eng', title: '清掉 3 条没人用的翻译', tag: '复查新增', owner: 'Claude',
-        desc: '`tools/check_translations.py` 报的：「指甲堆」「锚链」「【主神】」。' },
 
       // ── 游戏：等你定的
       { id: 'g-hero', g: 'game', s: 'g-decide', title: '枪手换成狂野比尔·希科克、法师换成浮士德', owner: '你',
@@ -160,8 +166,6 @@
       // ── 游戏：待定的设计和数值
       { id: 'g-prophet', g: 'game', s: 'g-tbd', title: '法师被动「先知」',
         desc: '是「升级四选一」，但现在所有角色升级都是四选一，等于没有被动，要重新设计。法师换成浮士德时一起改。', dec: ['d-prophet'] },
-      { id: 'g-fate', g: 'game', s: 'g-tbd', title: '改写命运的奖励',
-        desc: '改写命运现在不加奖励点（`FATE_REWARD = 0`），要定公式。', dec: ['d-fate'] },
 
       // ── 游戏：以后的想法
       { id: 'g-faith', g: 'game', s: 'g-later', idea: true, title: '信仰：放逐、房间里的神像、三神传说',
@@ -170,6 +174,8 @@
         desc: '老歌者和刻满计数痕的符文石。', links: [{ t: '世界观', f: REPO + '/docs/世界观设定.md' }] },
       { id: 'g-next', g: 'game', s: 'g-later', idea: true, title: '后续篇章',
         desc: '西行、封神、山海经等（世界观第三节）。' },
+      { id: 'g-fate', g: 'game', s: 'g-later', idea: true, title: '改写命运的奖励',
+        desc: '旧第三关维格利德战场的「改写命运」已随割草玩法删掉（代码在 tag `legacy-survivors`）。做第三关房间时重新设计，奖励公式一起定。', dec: ['d-fate'] },
       { id: 'g-sidequest', g: 'game', s: 'g-later', idea: true, title: '交互式支线事件',
         desc: '游戏设定「剧情呈现方式」第三层。' },
     ],
@@ -180,6 +186,9 @@
         q: '11 月 16 日前要导出可玩版本。装备系统还没接进游戏：剑士武器层和六步接入（掉落、背包、强化、分解）都没做；验收里性能和真人通关也还没过。',
         opts: [{ v: 'V1 不含装备系统，先过验收' }, { v: 'V1 只含剑士武器层' }, { v: 'V1 含完整装备系统' }],
         resolved: { choice: 'V1 含完整装备系统', date: '2026-11-09' } },
+      { id: 'd-v1date', g: 'life', title: '游戏 V1 的新截止日期',
+        q: '原定 11 月 16 日前导出 V1，已经过了。现在主线是求职和雅思，游戏要不要定一个新日期？定的话写在下面。',
+        opts: [{ v: '定新日期（写在下面）' }, { v: '先不定，雅思考完再说' }] },
       { id: 'd-portfolio', g: 'life', title: '作品集网站展示哪些项目', due: '2026-11-20T00:00:00+08:00',
         q: '11 月 20 日前完成网站。先定要展示的项目，写在下面。',
         resolved: { note: 'Primoria和这款游戏肯定是要展示的,还有什么你推荐我展示, 我想的是 做成那种scroll-triggered split-screen transitions', date: '2026-11-09' } },
@@ -217,7 +226,7 @@
       { id: 'd-prophet', g: 'game', title: '法师被动「先知」怎么改',
         q: '现在写的是「每次升级从四个选项中选择一个」，所有角色都这样，等于没有被动。新被动写在下面。' },
       { id: 'd-fate', g: 'game', title: '改写命运的奖励公式',
-        q: '现在 `FATE_REWARD = 0`，改写命运不加奖励点。' },
+        q: '旧代码里 `FATE_REWARD = 0`，改写命运不加奖励点。这套机制已随旧第三关删掉，做第三关房间时再定，不急。' },
       { id: 'd-chest', g: 'game', title: '各类房间清房宝箱的品质和数量',
         q: '清完一间战斗房掉宝箱，宝箱里是装备。普通战斗、特殊战斗、精英挑战、极限生存、契约试炼各掉什么品质、几件，写在下面。' },
       { id: 'd-rename', g: 'game', title: '「主神」「主神空间」「轮回者」的新叫法',
