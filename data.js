@@ -95,6 +95,9 @@
         title: '游戏 V1', desc: '定下 V1 的玩法与开发范围，完成开发、试玩检查，并导出一个可玩的版本。',
         links: [{ t: '游戏待办明细', a: '#group-game' }], dec: ['d-v1', 'd-v1date'] },
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
+      { id: 'p-mac-trash', g: 'life', s: 'life', owner: '你', short: 'Mac 清理', title: 'Mac 优化收尾：检查并清空废纸篓',
+        desc: '2026-12-10 Mac 优化时移进废纸篓的东西（构建产物、残留文件、旧配置）确认没有误删后清空，空间才会真正释放。另外在 Finder 里把 `~/Library/Containers` 下的「讯飞输入法」拖进废纸篓（受系统保护，脚本删不掉）。',
+        links: [{ t: 'Mac 优化记录与还原脚本', f: '/Users/zhangjunqiu/Desktop/知行合一/Mac优化' }] },
 
       // ── 游戏：03 核心战斗（收尾）
       { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 验收搁置（2026-12-08）',
