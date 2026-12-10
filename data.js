@@ -63,7 +63,7 @@
         title: 'MyCareersFuture 上的职位要 Singpass 登录，还没投投递,审核一下' },
       { id: 'p-job-jobstreet', g: 'next', s: 'job', short: 'JobStreet', done: '2026-12-09',
         title: '继续job street公司投递' },
-      { id: 'p-job-maxify', g: 'next', s: 'job', short: 'Maxify', due: '2026-12-10T18:00:00+08:00', dueText: '2026 年 12 月 10 日 18:00',
+      { id: 'p-job-maxify', g: 'next', s: 'job', short: 'Maxify', done: '2026-12-10', due: '2026-12-10T18:00:00+08:00', dueText: '2026 年 12 月 10 日 18:00',
         title: 'Maxify AI报告回复' },
       { id: 'p-job-chronoai', g: 'next', s: 'job', short: 'ChronoAI', owner: '你', flag: '机器人已聊完 · 发准证时间线后等 HR',
         title: '处理ChronoAI的简历投递' },
