@@ -66,7 +66,7 @@
       { id: 'p-boss-wechat', g: 'next', s: 'job', short: 'BOSS 微信号', owner: 'Claude', flag: '12-12 你给了微信号 · Codex 去改',
         title: 'BOSS直聘：把朋友的微信号换成你的',
         desc: 'BOSS 资料里还留着你朋友的微信号，网页版清空后保存，旧号又回来了。你 12-12 给了自己的微信号，Codex 下一轮改资料时直接替换。网页版还是改不了的话，再请你在手机 App 里改：我的 → 个人信息 → 微信号。' },
-      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet'], flag: '12-12 打招呼 6 个（广州 AI 应用 / 全栈，含 2 个实习）',
+      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet'], flag: '已打招呼 9 个 · 12-13 早上锁屏没跑成，中午再跑',
         title: 'BOSS直聘：换成你的资料，主动打招呼',
         desc: 'Codex 先把朋友的资料换成你的：头像、个人优势、经历、项目、教育、两份中文简历附件，设好自定义招呼语。求职期望放宽：AI 应用 / 全栈 / 前端 / Python，全职 8-12K，另加一个实习期望。资料改好后才开始打招呼：只挑学历、经验、技能都符合的岗位（广州、深圳、上海、杭州、南京、苏州、北京），每个岗位再发一句针对职位描述的跟进。前几天每天最多 15 个，避免海外 IP 被限流。HR 要简历就发附件；问面试时间、要电话或微信、谈薪资的不回，记到 boss/inbox.md 由你处理。',
         links: [{ t: '打招呼记录', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/apply-log.json' }, { t: '待你回复的消息', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/inbox.md' }] },
@@ -91,7 +91,10 @@
       { id: 'p-job-answers', g: 'next', s: 'job', short: '表单问题', owner: '你', done: '2026-12-13', flag: '已回答 · Codex 补投中',
         title: '回答官网申请表里卡住的几个问题',
         desc: '回答后 Claude 让 Codex 补投。① 华为实习：英语成绩是必填，即使证书选「无」也不让过。你有四六级或其他英语成绩吗？没有的话华为实习先放下。② Micron：有没有学校或公司的服务合约（bond）？以前投过 Micron 吗？打算加入营利公司的董事会吗？东莞 CNC 实习的月薪大概多少？③ Thought Machine：每周至少 4 天到办公室上班，可以吗？④ ST Engineering：出生国家是中国吗？⑤ Activate Interactive：工作许可选项里没有学生准证，和 Grab 一样，按你的做法跳过。' },
-      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab'], flag: '12-13 凌晨新投 12 个：拼多多、STMicro、Thought Machine、Rimes + 柔佛 7 个',
+      { id: 'p-job-answers2', g: 'next', s: 'job', short: '表单问题 2', owner: '你', flag: '3 个问题等你回答',
+        title: '回答官网申请表里新卡住的 3 个问题',
+        desc: '回答后 Claude 让 Codex 补投。① 华为（全职和实习都卡在校招资料）：在 JCU 或专科时当过学生干部吗？当过的话是什么职务？② Micron：东莞 CNC 实习每月 6000 元全是底薪，还是含奖金、补贴？③ Elitez（新加坡，测试开发岗）：有没有排查问题根本原因的经验？有没有写过自动化功能测试或非功能测试？都没有就跳过这家。' },
+      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab', 'd-mac-lock'], flag: '12-13 凌晨新投 12 个 · 早上那轮因锁屏全没跑成，已撤回误记',
         title: '去公司官网和其他招聘网站投递',
         desc: 'Codex 在你的 Chrome 里用 Gmail 注册账号后投递，验证邮件由它自己去 Gmail 看。三批：新加坡 14 家会办准证的公司（TikTok、Shopee、Grab、BIGO、Moomoo、老虎、OKX、SHEIN、Lazada、携程、阿里、华为、ADVANCE.AI、Binance），中国大厂 2027 届校招官网（补录和持续招聘的岗位），柔佛州（JobStreet 马来西亚站、Hiredly；马来西亚工作准证要求月薪至少 RM5,000，低于这个的职位不投）。新加坡和柔佛只投应届全职；中国也投日常实习和转正实习（本科背景偏弱，实习更容易进）。申请里的自我介绍和“为什么想加入”都用你的口吻写，统一按简历文件夹里的「自我介绍_投递用」。',
         links: [{ t: '任务说明', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/官网投递/brief-official.md' }] },
@@ -245,6 +248,9 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
+      { id: 'd-mac-lock', g: 'life', title: '夜里让 Codex 投简历：Mac 要不要关掉自动锁屏',
+        q: 'Codex 投简历要看得见屏幕。12-13 早上 7 点额度刷新时 Mac 是锁屏状态，那一轮 30 次全部失败，白白用掉一次额度。现在脚本会先查锁屏，锁着就每 15 分钟再看一次，不浪费额度，但也投不了。想让它夜里也投，就要关掉自动锁屏（系统设置 → 锁定屏幕），睡前插电、不手动锁屏；代价是这段时间谁都能直接用你的电脑。',
+        opts: [{ v: '关掉自动锁屏，夜里也投' }, { v: '保持锁屏，只在我开着电脑时投' }] },
       { id: 'd-pdd-edu', g: 'life', title: '拼多多：专科的「学历类型」怎么选',
         q: '拼多多官网要求把福州墨尔本理工的专科也填上，必填「学历类型」。两个岗位（Web 前端、服务端）都卡在这里，没投出去。你当年是高考统招进去的全日制吗？',
         opts: [{ v: '统招全日制' }, { v: '统招非全日制' }, { v: '其他（写在下面）' }],
