@@ -84,7 +84,7 @@
         title: '跟进 HR 邮件投递的回复',
         desc: 'MyCareersFuture 只对公民和 PR 开放，用不了。广告里留了 HR 邮箱的 35 个职位改成直接发邮件投递（14 封，多数是猎头公司）。',
         links: [{ t: '发送记录', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/新加坡全职/邮件投递/sent-log.json' }] },
-      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', flag: '12-12 已投 Shopee、TikTok',
+      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab'], flag: '12-12 已投 Shopee、TikTok',
         title: '去公司官网和其他招聘网站投递',
         desc: 'Codex 在你的 Chrome 里用 Gmail 注册账号后投递，验证邮件由它自己去 Gmail 看。三批：新加坡 14 家会办准证的公司（TikTok、Shopee、Grab、BIGO、Moomoo、老虎、OKX、SHEIN、Lazada、携程、阿里、华为、ADVANCE.AI、Binance），中国大厂 2027 届校招官网（补录和持续招聘的岗位），柔佛州（JobStreet 马来西亚站、Hiredly；马来西亚工作准证要求月薪至少 RM5,000，低于这个的职位不投）。新加坡和柔佛只投应届全职；中国也投日常实习和转正实习（本科背景偏弱，实习更容易进）。申请里的自我介绍和“为什么想加入”都用你的口吻写，统一按简历文件夹里的「自我介绍_投递用」。',
         links: [{ t: '任务说明', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/官网投递/brief-official.md' }] },
