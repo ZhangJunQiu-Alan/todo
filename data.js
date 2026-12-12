@@ -63,7 +63,7 @@
         title: '注册国内求职平台',
         desc: '用国内手机号注册并实名：BOSS直聘、牛客网、实习僧、脉脉（手机装 App 最方便），小红书用现有账号。每个平台上传中文简历，意向填 AI 应用开发 / 全栈 / 后端，城市选广州、深圳、上海、杭州、南京、苏州。最高学历填 JCU 本科，不要用学信网的专科信息。登录后告诉 Claude。',
         links: [{ t: '平台清单和注意事项', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/国内求职平台.md' }] },
-      { id: 'p-job-boss', g: 'next', s: 'job', short: 'Boss/猎聘', dec: 'd-boss-greet',
+      { id: 'p-job-boss', g: 'next', s: 'job', short: 'Boss/猎聘', dec: ['d-boss-greet'],
         title: 'Boss 直聘 / 猎聘投递' },
       { id: 'p-job-xinpoint', g: 'next', s: 'job', short: 'XIN POINT', owner: '你', flag: '12-10 已回 8 个问题 · 等 HR 安排面试',
         title: 'XIN POINT：等 HR 安排面试',
