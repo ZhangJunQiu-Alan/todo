@@ -91,7 +91,7 @@
       { id: 'p-job-answers', g: 'next', s: 'job', short: '表单问题', owner: '你', done: '2026-12-13', flag: '已回答 · Codex 补投中',
         title: '回答官网申请表里卡住的几个问题',
         desc: '回答后 Claude 让 Codex 补投。① 华为实习：英语成绩是必填，即使证书选「无」也不让过。你有四六级或其他英语成绩吗？没有的话华为实习先放下。② Micron：有没有学校或公司的服务合约（bond）？以前投过 Micron 吗？打算加入营利公司的董事会吗？东莞 CNC 实习的月薪大概多少？③ Thought Machine：每周至少 4 天到办公室上班，可以吗？④ ST Engineering：出生国家是中国吗？⑤ Activate Interactive：工作许可选项里没有学生准证，和 Grab 一样，按你的做法跳过。' },
-      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab'], flag: '12-12 已投 Shopee、TikTok',
+      { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab'], flag: '12-13 凌晨新投 12 个：拼多多、STMicro、Thought Machine、Rimes + 柔佛 7 个',
         title: '去公司官网和其他招聘网站投递',
         desc: 'Codex 在你的 Chrome 里用 Gmail 注册账号后投递，验证邮件由它自己去 Gmail 看。三批：新加坡 14 家会办准证的公司（TikTok、Shopee、Grab、BIGO、Moomoo、老虎、OKX、SHEIN、Lazada、携程、阿里、华为、ADVANCE.AI、Binance），中国大厂 2027 届校招官网（补录和持续招聘的岗位），柔佛州（JobStreet 马来西亚站、Hiredly；马来西亚工作准证要求月薪至少 RM5,000，低于这个的职位不投）。新加坡和柔佛只投应届全职；中国也投日常实习和转正实习（本科背景偏弱，实习更容易进）。申请里的自我介绍和“为什么想加入”都用你的口吻写，统一按简历文件夹里的「自我介绍_投递用」。',
         links: [{ t: '任务说明', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/官网投递/brief-official.md' }] },
