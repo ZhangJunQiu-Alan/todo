@@ -66,7 +66,7 @@
       { id: 'p-boss-wechat', g: 'next', s: 'job', short: 'BOSS 微信号', owner: 'Claude', flag: '12-12 你给了微信号 · Codex 去改',
         title: 'BOSS直聘：把朋友的微信号换成你的',
         desc: 'BOSS 资料里还留着你朋友的微信号，网页版清空后保存，旧号又回来了。你 12-12 给了自己的微信号，Codex 下一轮改资料时直接替换。网页版还是改不了的话，再请你在手机 App 里改：我的 → 个人信息 → 微信号。' },
-      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet'], flag: '资料改了一半 · 12-12 22:48 额度刷新，继续改',
+      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet'], flag: '12-12 打招呼 6 个（广州 AI 应用 / 全栈，含 2 个实习）',
         title: 'BOSS直聘：换成你的资料，主动打招呼',
         desc: 'Codex 先把朋友的资料换成你的：头像、个人优势、经历、项目、教育、两份中文简历附件，设好自定义招呼语。求职期望放宽：AI 应用 / 全栈 / 前端 / Python，全职 8-12K，另加一个实习期望。资料改好后才开始打招呼：只挑学历、经验、技能都符合的岗位（广州、深圳、上海、杭州、南京、苏州、北京），每个岗位再发一句针对职位描述的跟进。前几天每天最多 15 个，避免海外 IP 被限流。HR 要简历就发附件；问面试时间、要电话或微信、谈薪资的不回，记到 boss/inbox.md 由你处理。',
         links: [{ t: '打招呼记录', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/apply-log.json' }, { t: '待你回复的消息', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/inbox.md' }] },
