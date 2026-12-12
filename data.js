@@ -112,8 +112,12 @@
       { id: 'p-mac-trash', g: 'life', s: 'life', owner: '你', short: 'Mac 清理', title: 'Mac 优化收尾：检查并清空废纸篓',
         desc: '2026-12-10 Mac 优化时移进废纸篓的东西（构建产物、残留文件、旧配置）确认没有误删后清空，空间才会真正释放。另外在 Finder 里把 `~/Library/Containers` 下的「讯飞输入法」拖进废纸篓（受系统保护，脚本删不掉）。',
         links: [{ t: 'Mac 优化记录与还原脚本', f: '/Users/zhangjunqiu/Desktop/知行合一/Mac优化' }] },
+      { id: 'p-gmail-pay', g: 'life', s: 'life', owner: '你', short: '扣款失败', flag: '12-12 查 Gmail 发现',
+        title: '处理 Gmail 里 3 件付款 / 账户的事',
+        desc: '这 3 封在 Gmail 里留着未读，其余最近 6 周的邮件已标为已读。① Hostinger VPS（KVM 2）月费 26.69 美元扣款失败（11-30），服务期到 12-26：要继续用就进 hPanel 更新付款方式，不用就取消，免得被停机。② Perplexity 10.90 美元连续扣款失败（最后一次 11-26），起因多半是 10-29 要求 30 天内重新验证学生身份没做：要用就重新验证或换卡，不用就取消订阅。③ 长桥证券 11-05 自动换汇后仍欠约 186.68 美元：入金或手动换汇把美元欠款还清，免得一直计利息。另外 11-03 之前还有一大批很旧的未读邮件（CI 通知、日结单、推广），我扫了重要的一遍，没有还要处理的。可以在 Gmail 网页搜 `is:unread before:2026/11/04`，全选 →「选择所有匹配的会话」→ 标为已读。',
+        links: [{ t: 'Hostinger hPanel 账单', u: 'https://hpanel.hostinger.com/billings' }, { t: 'Perplexity 设置', u: 'https://www.perplexity.ai/settings/account' }] },
       { id: 'p-domain-whois', g: 'life', s: 'life', owner: '你', short: '域名验证', title: '验证 Dynadot 的 Whois 联系人（primoria.app）',
-        desc: '11-12 Dynadot 来信：联系人记录 15 天未验证，`primoria.app` 被置为 registrant_unverified，不能修改域名设置；之后没收到验证成功的邮件。登录 Dynadot → Contact Records，看「gTLD Verified」；未验证就点验证邮件里的链接或在后台重发。',
+        desc: '11-12 Dynadot 来信：联系人记录 15 天未验证，`primoria.app` 被置为 registrant_unverified，不能修改域名设置；之后没收到验证成功的邮件。12-12 查注册局：域名状态正常、没有被暂停，网站能打开。登录 Dynadot → Contact Records，看「gTLD Verified」；未验证就点验证邮件里的链接或在后台重发。',
         links: [{ t: 'Dynadot Contact Records', u: 'https://www.dynadot.com/account/domain/contact/list.html' }] },
 
       // ── 游戏：03 核心战斗（收尾）
