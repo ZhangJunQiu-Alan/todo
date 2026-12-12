@@ -88,7 +88,7 @@
         title: '网易校招：需要你自己投',
         desc: 'Codex 的电脑操作工具在网易招聘页面被禁止，一打开就结束会话，试了两次都一样。你有空自己去网易校招官网，投 AI 应用 / 前端 / 全栈 / 后端（Python）的 2027 届岗位或实习，城市优先广州、深圳、上海、杭州。投完告诉我，我记进投递表。',
         links: [{ t: '网易校招', u: 'https://campus.163.com/' }] },
-      { id: 'p-job-answers', g: 'next', s: 'job', short: '表单问题', owner: '你', flag: '12-13 凌晨 4 家卡住',
+      { id: 'p-job-answers', g: 'next', s: 'job', short: '表单问题', owner: '你', done: '2026-12-13', flag: '已回答 · Codex 补投中',
         title: '回答官网申请表里卡住的几个问题',
         desc: '回答后 Claude 让 Codex 补投。① 华为实习：英语成绩是必填，即使证书选「无」也不让过。你有四六级或其他英语成绩吗？没有的话华为实习先放下。② Micron：有没有学校或公司的服务合约（bond）？以前投过 Micron 吗？打算加入营利公司的董事会吗？东莞 CNC 实习的月薪大概多少？③ Thought Machine：每周至少 4 天到办公室上班，可以吗？④ ST Engineering：出生国家是中国吗？⑤ Activate Interactive：工作许可选项里没有学生准证，和 Grab 一样，按你的做法跳过。' },
       { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab'], flag: '12-12 已投 Shopee、TikTok',
