@@ -59,6 +59,10 @@
         title: '找 internship 或者是工作',
         desc: '范围：新加坡、中国（广深沪江浙）、马来西亚柔佛州。所有投递汇总在 `求职/投递记录.xlsx`，每投完一批自动更新。',
         links: [{ t: '投递记录 Excel', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/投递记录.xlsx' }] },
+      { id: 'p-job-cn-platforms', g: 'next', s: 'job', short: '国内平台', owner: '你', flag: '12-12 清单已整理',
+        title: '注册国内求职平台',
+        desc: '用国内手机号注册并实名：BOSS直聘、牛客网、实习僧、脉脉（手机装 App 最方便），小红书用现有账号。每个平台上传中文简历，意向填 AI 应用开发 / 全栈 / 后端，城市选广州、深圳、上海、杭州、南京、苏州。最高学历填 JCU 本科，不要用学信网的专科信息。登录后告诉 Claude。',
+        links: [{ t: '平台清单和注意事项', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/国内求职平台.md' }] },
       { id: 'p-job-boss', g: 'next', s: 'job', short: 'Boss/猎聘',
         title: 'Boss 直聘 / 猎聘投递' },
       { id: 'p-job-xinpoint', g: 'next', s: 'job', short: 'XIN POINT', owner: '你', flag: '12-10 已回 8 个问题 · 等 HR 安排面试',
@@ -225,6 +229,10 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
+      { id: 'd-boss-greet', g: 'life', title: 'BOSS直聘要不要让 Codex 替你打招呼',
+        q: 'BOSS 上投递就是给招聘方发一条招呼消息，等于以你的名义发消息。让 Codex 发：它在 Chrome 里用网页版挑匹配的岗位，用你确认过的中文自我介绍打招呼，每天限量避免风控。你自己发：Claude 每天列推荐岗位清单，你在手机上发。',
+        opts: [{ v: '让 Codex 替我发' }, { v: '我自己发，Claude 列清单' }],
+        links: [{ t: '平台清单', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/国内求职平台.md' }] },
       { id: 'd-v1', g: 'life', title: '游戏 V1 的玩法与开发范围', due: '2026-11-16T00:00:00+08:00',
         q: '11 月 16 日前要导出可玩版本。装备系统还没接进游戏：剑士武器层和六步接入（掉落、背包、强化、分解）都没做；验收里性能和真人通关也还没过。',
         opts: [{ v: 'V1 不含装备系统，先过验收' }, { v: 'V1 只含剑士武器层' }, { v: 'V1 含完整装备系统' }],
