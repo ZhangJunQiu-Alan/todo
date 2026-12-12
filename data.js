@@ -101,6 +101,9 @@
       { id: 'p-mac-trash', g: 'life', s: 'life', owner: '你', short: 'Mac 清理', title: 'Mac 优化收尾：检查并清空废纸篓',
         desc: '2026-12-10 Mac 优化时移进废纸篓的东西（构建产物、残留文件、旧配置）确认没有误删后清空，空间才会真正释放。另外在 Finder 里把 `~/Library/Containers` 下的「讯飞输入法」拖进废纸篓（受系统保护，脚本删不掉）。',
         links: [{ t: 'Mac 优化记录与还原脚本', f: '/Users/zhangjunqiu/Desktop/知行合一/Mac优化' }] },
+      { id: 'p-domain-whois', g: 'life', s: 'life', owner: '你', short: '域名验证', title: '验证 Dynadot 的 Whois 联系人（primoria.app）',
+        desc: '11-12 Dynadot 来信：联系人记录 15 天未验证，`primoria.app` 被置为 registrant_unverified，不能修改域名设置；之后没收到验证成功的邮件。登录 Dynadot → Contact Records，看「gTLD Verified」；未验证就点验证邮件里的链接或在后台重发。',
+        links: [{ t: 'Dynadot Contact Records', u: 'https://www.dynadot.com/account/domain/contact/list.html' }] },
 
       // ── 游戏：03 核心战斗（收尾）
       { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 验收搁置（2026-12-08）',
