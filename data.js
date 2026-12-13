@@ -91,7 +91,7 @@
       { id: 'p-job-answers', g: 'next', s: 'job', short: '表单问题', owner: '你', done: '2026-12-13', flag: '已回答 · Codex 补投中',
         title: '回答官网申请表里卡住的几个问题',
         desc: '回答后 Claude 让 Codex 补投。① 华为实习：英语成绩是必填，即使证书选「无」也不让过。你有四六级或其他英语成绩吗？没有的话华为实习先放下。② Micron：有没有学校或公司的服务合约（bond）？以前投过 Micron 吗？打算加入营利公司的董事会吗？东莞 CNC 实习的月薪大概多少？③ Thought Machine：每周至少 4 天到办公室上班，可以吗？④ ST Engineering：出生国家是中国吗？⑤ Activate Interactive：工作许可选项里没有学生准证，和 Grab 一样，按你的做法跳过。' },
-      { id: 'p-job-answers2', g: 'next', s: 'job', short: '表单问题 2', owner: '你', flag: '3 个问题等你回答',
+      { id: 'p-job-answers2', g: 'next', s: 'job', short: '表单问题 2', owner: '你', done: '2026-12-13', flag: '已回答 · 下轮额度补投',
         title: '回答官网申请表里新卡住的 3 个问题',
         desc: '回答后 Claude 让 Codex 补投。① 华为（全职和实习都卡在校招资料）：在 JCU 或专科时当过学生干部吗？当过的话是什么职务？② Micron：东莞 CNC 实习每月 6000 元全是底薪，还是含奖金、补贴？③ Elitez（新加坡，测试开发岗）：有没有排查问题根本原因的经验？有没有写过自动化功能测试或非功能测试？都没有就跳过这家。' },
       { id: 'p-job-offsite', g: 'next', s: 'job', short: '官网投递', owner: 'Claude', dec: ['d-pdd-edu', 'd-grab', 'd-mac-lock'], flag: '12-13 凌晨新投 12 个 · 早上那轮因锁屏全没跑成，已撤回误记',
