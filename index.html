@@ -184,6 +184,8 @@ button.decbadge:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--
 .dgroup>h3 span{background:var(--gc);color:var(--gt);padding:7px 12px;border:2.5px solid #fff}
 .dgroup>h3::after{content:'';flex:1;height:3px;background:#fff;opacity:.85}
 .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(350px,1fr));gap:22px;align-items:start}
+/* 瀑布流：脚本按卡片高度设跨行数，卡片接到最短的一列下面，不留空隙；没有脚本时仍是普通网格 */
+.cards.masonry,.dgrid.masonry{grid-auto-rows:2px;row-gap:0}
 .dcard{background:#fff;color:var(--ink);box-shadow:8px 8px 0 var(--yel);transition:box-shadow .3s,transform .15s;position:relative}
 .dcard:hover{transform:translate(-2px,-2px)}
 .dcard .hd2{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--yel);padding:10px 16px;border-bottom:3px solid var(--ink);font-size:15px;transition:background .3s,color .3s}
@@ -466,6 +468,21 @@ button.decbadge:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--
     return h;
   }
 
+  // 瀑布流：行高 2px，每张卡片按自身高度加间距跨行；网格自动放进最先空出来的一列，阅读顺序不变。卡片高度变了（字体加载、勾选、窗口宽度）就重算
+  const ROW = 2;
+  const fit = (el) => {
+    const gap = parseFloat(getComputedStyle(el.parentElement).columnGap) || 20;
+    el.style.gridRowEnd = 'span ' + Math.max(1, Math.ceil((el.offsetHeight + gap) / ROW));
+  };
+  const fitRO = 'ResizeObserver' in window ? new ResizeObserver((es) => es.forEach((e) => fit(e.target))) : null;
+  function masonry() {
+    if (!fitRO) return;
+    document.querySelectorAll('.cards, .dgrid').forEach((g) => {
+      [...g.children].forEach((el) => { fit(el); fitRO.observe(el); });
+      g.classList.add('masonry');
+    });
+  }
+
   function render() {
     const css = document.createElement('style');
     css.textContent = groupStyles();
@@ -478,6 +495,7 @@ button.decbadge:hover{transform:translate(-2px,-2px);box-shadow:5px 5px 0 var(--
         ${foldPanel('decisions-' + g.id, `<div class="dgrid">${list.map(decHTML).join('')}</div>`)}</section>`;
     }).join('') || '<p class="dempty">目前没有待拍板的决策。</p>';
     $('lanes').innerHTML = lanesHTML();
+    masonry();
     $('gbs').innerHTML = D.groups.map((g) => `<button class="gb" data-g="${g.id}" data-goto="group-${g.id}"><span>${esc(g.short)}</span><span class="tr"><i data-gbi="${g.id}"></i></span><span class="n w" data-gbn="${g.id}"></span></button>`).join('');
   }
 
