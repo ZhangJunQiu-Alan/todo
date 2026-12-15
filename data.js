@@ -203,7 +203,7 @@
         title: '游戏 V1', desc: '定下 V1 的玩法与开发范围，完成开发、试玩检查，并导出一个可玩的版本。',
         links: [{ t: '游戏待办明细', a: '#group-game' }], dec: ['d-v1', 'd-v1date'] },
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
-      { id: 'p-gmail-pay', g: 'life', s: 'life', owner: '你', short: '扣款失败', due: '2026-12-26T00:00:00+08:00', dueText: '2026 年 12 月 26 日前（Hostinger 服务到这天）', flag: '12-12 查 Gmail 发现',
+      { id: 'p-gmail-pay', g: 'life', s: 'life', owner: '你', short: '扣款失败', dec: ['d-primoria-hosting'], due: '2026-12-26T00:00:00+08:00', dueText: '2026 年 12 月 26 日前（Hostinger 服务到这天）', flag: '12-12 查 Gmail 发现',
         title: '处理 Hostinger 和长桥证券的付款问题',
         desc: 'Hostinger 和长桥这 2 封在 Gmail 里留着未读。① Hostinger VPS（KVM 2）月费 26.69 美元扣款失败（11-30），服务期到 12-26：要继续用就进 hPanel 更新付款方式，不用就取消，免得被停机。**注意：`primoria.app` 就跑在这台 VPS 上（12-15 查 IP 一致），停机网站就打不开。** ② Perplexity：12-15 你说好久没用、自己取消自动扣款也失败了，决定不要了；它的 47 封邮件已标为垃圾邮件（拉黑）。11-05 到 11-26 扣了 9 次都失败，之后没再扣，卡没被扣到钱，不用再管。③ 长桥证券 11-05 自动换汇后仍欠约 186.68 美元：入金或手动换汇把美元欠款还清，免得一直计利息。12-15 已把 7 月以来积压的其他未读邮件（CI 通知、日结单、推广等）全部标为已读，重要的扫过一遍，没有别的要处理。',
         links: [{ t: 'Hostinger hPanel 账单', u: 'https://hpanel.hostinger.com/billings' }] },
@@ -435,6 +435,18 @@
         ],
         rec: '司馆 / 白廊 / 巡界者',
         links: [{ t: 'Agent 讨论的建议（宝箱与改名）', f: REPO + '/docs/宝箱与改名建议.md' }] },
+      { id: 'd-primoria-hosting', g: 'life', title: 'Primoria 网站以后放哪：续 Hostinger、换免费服务器，还是改成无服务器',
+        q: '`primoria.app` 跑在 Hostinger VPS 上（月费 26.69 美元，扣款失败，服务到 12-26）。Lumina 不用付服务器钱，是因为它的后端全是短接口，能放在 Supabase Edge Functions 上；Primoria 有 AI 导师和 3 个后台任务要一直运行，所以要租服务器。12-16 Claude 写了改成无服务器（Vercel + Supabase 免费档）的方案：固定月费能降到 0，但要改约 3–4 周代码，单个任务最长 300 秒，Vercel 免费档不能商用。12-26 前做不完。求职时一直在介绍 Primoria，网站停掉不好。如果选换免费服务器，最晚 12-22 定（Claude 建议），留几天搬家。',
+        opts: [
+          { v: '先续 Hostinger 一个月，同时试 Oracle 免费服务器', d: '网站不停。免费服务器搬成功再退 Hostinger；代码基本不用改。' },
+          { v: '直接换 Oracle 免费服务器，12-26 前搬完', d: '省下这个月的钱。但注册要绑信用卡，常常抢不到机器，抢不到网站就会停。' },
+          { v: '改成无服务器（Vercel + Supabase）', d: '约 3–4 周。做完前要么续费，要么网站暂停。' },
+          { v: '继续用 Hostinger，按月续费', d: '不用改，每月 26.69 美元。' },
+          { v: '其他（写在下面）' },
+        ],
+        rec: '先续 Hostinger 一个月，同时试 Oracle 免费服务器',
+        due: '2026-12-22T23:59:00+08:00',
+        links: [{ t: '无服务器改造方案', f: '/Users/zhangjunqiu/Documents/Project/Primoria/docs/Serverless改造方案.md' }, { t: '待办：Hostinger 付款', a: '#task-p-gmail-pay' }] },
     ],
   };
 })();
