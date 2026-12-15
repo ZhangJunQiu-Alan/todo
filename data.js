@@ -70,7 +70,7 @@
         title: '按 Excel 投国内岗位：先投最对口的 5 个',
         desc: '先投：兑观科技 I65（要 Next.js App Router，Primoria 用的就是）、小鹏海外留学生专项 F78、小天才 F29（学习产品，在东莞）、平安 Agent 前端 F17、中通服 F8。网申的自我评价用 K 列，BOSS 第一条消息用 L 列（三个链接另起一条发），投之前看 M 列。实习岗先问 HR「12 月修完课程、学位还没颁发，算不算在读」；要 5 到 6 个月的，先问能不能延长。国企、央企要海外学历认证（留服认证）。同一份 JD 有几个编号的只投一个（平安 F21–F24、小鹏 F78/F79）；同一家公司的几个岗位，别同一天发相近的打招呼。',
         links: [{ t: '200 个岗位 Excel', f: CN200 + '/中国求职岗位筛选_200个_2026-12-13.xlsx' }] },
-      { id: 'p-job-check-1214', g: 'next', s: 'job', short: '看投递结果', owner: '你', flag: '12-16 已查 Gmail + LinkedIn 站内信和申请状态：无面试邀请、无 HR 私信；新拒信 Thought Machine、Rajah & Tann；Fullerton Health、POET 已查看。BOSS 网页会拦截 Gemini 控制的浏览器，请在手机 App 看消息', due: '2026-12-14T15:15:00+08:00', dueText: '12 月 14 日（周一）求职时段',
+      { id: 'p-job-check-1214', g: 'next', s: 'job', short: '看投递结果', owner: '你', done: '2026-12-16', flag: '12-16 已查 Gmail + LinkedIn 站内信和申请状态：无面试邀请、无 HR 私信；新拒信 Thought Machine、Rajah & Tann；Fullerton Health、POET 已查看。BOSS 网页会拦截 Gemini 控制的浏览器，请在手机 App 看消息', due: '2026-12-14T15:15:00+08:00', dueText: '12 月 14 日（周一）求职时段',
         title: '看一下简历投递结果（12/14 周一）',
         desc: '求职时段（14:30–15:15）看 Gmail、BOSS 直聘、LinkedIn 有没有 HR 回复或面试邀请，再看一眼 `求职/投递记录.xlsx`。要你回复或约面试的告诉 Claude。' },
       { id: 'p-job-check-1215', g: 'next', s: 'job', short: '看投递结果', owner: '你', due: '2026-12-15T15:15:00+08:00', dueText: '12 月 15 日（周二）求职时段',
