@@ -205,11 +205,15 @@
       { id: 'p-masters-ps', g: 'life', s: 'life', title: '找一下NUS,NTU,SIT,SUTD相关的硕士项目后完成PS', dueText: '日期待确认' },
       { id: 'p-gmail-pay', g: 'life', s: 'life', owner: '你', short: '扣款失败', due: '2026-12-26T00:00:00+08:00', dueText: '2026 年 12 月 26 日前（Hostinger 服务到这天）', flag: '12-12 查 Gmail 发现',
         title: '处理 Gmail 里 3 件付款 / 账户的事',
-        desc: '这 3 封在 Gmail 里留着未读，其余最近 6 周的邮件已标为已读。① Hostinger VPS（KVM 2）月费 26.69 美元扣款失败（11-30），服务期到 12-26：要继续用就进 hPanel 更新付款方式，不用就取消，免得被停机。② Perplexity 10.90 美元连续扣款失败（最后一次 11-26），起因多半是 10-29 要求 30 天内重新验证学生身份没做：要用就重新验证或换卡，不用就取消订阅。③ 长桥证券 11-05 自动换汇后仍欠约 186.68 美元：入金或手动换汇把美元欠款还清，免得一直计利息。另外 11-03 之前还有一大批很旧的未读邮件（CI 通知、日结单、推广），我扫了重要的一遍，没有还要处理的。可以在 Gmail 网页搜 `is:unread before:2026/11/04`，全选 →「选择所有匹配的会话」→ 标为已读。',
+        desc: '这 3 封在 Gmail 里留着未读，其余最近 6 周的邮件已标为已读。① Hostinger VPS（KVM 2）月费 26.69 美元扣款失败（11-30），服务期到 12-26：要继续用就进 hPanel 更新付款方式，不用就取消，免得被停机。**注意：`primoria.app` 就跑在这台 VPS 上（12-15 查 IP 一致），停机网站就打不开。** ② Perplexity 10.90 美元连续扣款失败（最后一次 11-26），起因多半是 10-29 要求 30 天内重新验证学生身份没做：要用就重新验证或换卡，不用就取消订阅。③ 长桥证券 11-05 自动换汇后仍欠约 186.68 美元：入金或手动换汇把美元欠款还清，免得一直计利息。12-15 已把 7 月以来积压的其他未读邮件（CI 通知、日结单、推广等）全部标为已读，重要的扫过一遍，没有别的要处理。',
         links: [{ t: 'Hostinger hPanel 账单', u: 'https://hpanel.hostinger.com/billings' }, { t: 'Perplexity 设置', u: 'https://www.perplexity.ai/settings/account' }] },
       { id: 'p-domain-whois', g: 'life', s: 'life', owner: '你', short: '域名验证', due: '2026-12-17T23:59:00+08:00', dueText: '2026 年 12 月 17 日（Claude 建议，可改）', title: '验证 Dynadot 的 Whois 联系人（primoria.app）',
         desc: '11-12 Dynadot 来信：联系人记录 15 天未验证，`primoria.app` 被置为 registrant_unverified，不能修改域名设置；之后没收到验证成功的邮件。12-12 查注册局：域名状态正常、没有被暂停，网站能打开。登录 Dynadot → Contact Records，看「gTLD Verified」；未验证就点验证邮件里的链接或在后台重发。',
         links: [{ t: 'Dynadot Contact Records', u: 'https://www.dynadot.com/account/domain/contact/list.html' }] },
+      { id: 'p-nlb-zhuangzi', g: 'life', s: 'life', owner: '你', short: '还书', due: '2026-12-19T23:59:00+08:00', dueText: '2026 年 12 月 19 日（周六）到期', flag: '12-15 查 Gmail 发现',
+        title: 'NLB：还《庄子哲学》或续借',
+        desc: '12-14 NLB 提醒《庄子哲学》12 月 19 日到期。去图书馆还，或在 NLB Mobile app / 网站续借（已经续借过一次、或被别人预约了就续不了）。',
+        links: [{ t: 'NLB 我的图书馆', u: 'https://www.nlb.gov.sg/mylibrary/' }] },
 
       // ── 游戏：03 核心战斗（收尾）
       { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 验收搁置（2026-12-08）',
