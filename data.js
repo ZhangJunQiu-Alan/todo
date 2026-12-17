@@ -120,7 +120,7 @@
         title: '星织面试前：用 PPT 完整排练一遍',
         desc: '演示共 18 页：前 15 页主讲，约 10 分钟；后 3 页是附录（AI 短片、死锁、成本测算），问到再翻。每页下面的备注就是讲稿。重点练第 6–11 页的六个架构取舍：每页按「问题 → 其他做法 → 我的选择 → 代价」讲。线上面试的话先试一次共享屏幕，确认封面上的三个链接能点开；用浏览器全屏放映，导出成 PowerPoint 中文字体可能会变。',
         links: [{ t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
-      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料和面试 PPT 已做好', dec: 'd-hackastone-ntu',
+      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料和面试 PPT 已做好', dec: ['d-hackastone-ntu'],
         title: '星织互娱 AI Agent 应用开发工程师 面试',
         desc: '广州的广告营销公司（BOSS 直聘），岗位接受应届生，9–14K。中文面试，可能有 Python/SQL 笔试或现场用 AI 工具做小任务。面试前两天看 01 号、04 号第 1–3 节（自己跑一遍报表代码）、05 号自测题。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }, { t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
