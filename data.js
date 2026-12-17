@@ -116,10 +116,14 @@
         title: 'LONGMOTIVE R&D Engineer 面试',
         desc: '柔佛 Kempas 的数据中心建设公司，研发部 R&D Engineer，英文为主，也可能说中文。线下的话 13:00 前出发（周一下午关口可能堵），带护照、3 份英文简历、电脑（准备 Primoria 离线截图）。投递时填的期望是 RM 5K basic、1 月 25 日入职、需要公司办工作准证（应届生办 EP 有工作经验门槛，先在 WhatsApp 问 HR）。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
-      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料已备好 · 面试 PPT 制作中',
+      { id: 'p-job-xingzhi-ppt', g: 'next', s: 'job', short: '练 PPT', owner: '你', due: '2026-12-18T09:30:00+08:00', dueText: '12 月 18 日（周五）上午，面试前', hot: true, flag: '演示已做好 · 每页讲稿在备注里',
+        title: '星织面试前：用 PPT 完整排练一遍',
+        desc: '演示共 18 页：前 15 页主讲，约 10 分钟；后 3 页是附录（AI 短片、死锁、成本测算），问到再翻。每页下面的备注就是讲稿。重点练第 6–11 页的六个架构取舍：每页按「问题 → 其他做法 → 我的选择 → 代价」讲。线上面试的话先试一次共享屏幕，确认封面上的三个链接能点开；用浏览器全屏放映，导出成 PowerPoint 中文字体可能会变。',
+        links: [{ t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
+      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料和面试 PPT 已做好', dec: 'd-hackastone-ntu',
         title: '星织互娱 AI Agent 应用开发工程师 面试',
         desc: '广州的广告营销公司（BOSS 直聘），岗位接受应届生，9–14K。中文面试，可能有 Python/SQL 笔试或现场用 AI 工具做小任务。面试前两天看 01 号、04 号第 1–3 节（自己跑一遍报表代码）、05 号自测题。',
-        links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
+        links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }, { t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
       { id: 'p-job-xinpoint', g: 'next', s: 'job', short: 'XIN POINT', owner: '你', flag: '12-10 已回 8 个问题 · 等 HR 安排面试',
         title: 'XIN POINT：等 HR 安排面试',
         desc: 'Agent Engineer（模具设计方向的 AI Agent）岗位。HR 12-10 上午发来 8 个面试前问题（国籍、所在地、年龄、语言、学历、入职时间、模具 Agent 经验、薪资和出差），你当天 13:39 已回复。' },
@@ -364,6 +368,11 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
+      { id: 'd-hackastone-ntu', g: 'life', title: 'HackaStone 的主办方：简历和资料里的「NTU 主办」要不要改',
+        q: '简历、作品集和面试资料都写着「南洋理工大学（NTU）主办」，但比赛官网写的主办方是 Association of Global AI Technomics Education & Exchange，NTU 的蔡宜宇是三位总主席之一（另两位来自 NVIDIA 和荷兰 Windesheim 大学）。面试 PPT 上有入围名单的链接，面试官点开就能看到，所以 PPT 里没写主办方。口头可以说「国际 AI 教育黑客松，总主席来自 NTU」。',
+        opts: [{ v: '改成「国际 AI 教育黑客松，总主席来自 NTU」', d: '简历、作品集和面试资料一起改' }, { v: '保持「NTU 主办」' }],
+        rec: '改成「国际 AI 教育黑客松，总主席来自 NTU」', due: '2026-12-21T12:00:00+08:00',
+        links: [{ t: 'HackaStone 官网', u: 'https://hackastone.varteledu.com/' }, { t: '入围名单', u: 'https://hackastone.varteledu.com/finalist/' }] },
       { id: 'd-codex-weekly', g: 'game', title: 'Codex 本周额度不多了：剑士 MCP 重做用到哪儿停',
         q: '剑士第 06 步改用 Blender MCP 重做后，每一步都要截图看，额度用得快：12-13 23:21–23:58 每周额度从 51% 涨到 62%，5 小时额度从 26% 到 95%。每周额度 12-19 16:33 才重置。按你之前选的「先投简历」，我先定了：剑士用到每周 75% 就停，剩下的留给投简历；5 小时额度用完会自动等刷新再接着做。重做全部做完大概不够这点额度。',
         opts: [{ v: '照现在：剑士用到每周 75% 就停' }, { v: '剑士暂停到 12-19 额度重置' }, { v: '剑士优先，用完也行' }, { v: '买额度或换账号' }],
