@@ -244,9 +244,6 @@
         title: 'NLB：还《庄子哲学》或续借',
         desc: '12-14 NLB 提醒《庄子哲学》12 月 19 日到期。去图书馆还，或在 NLB Mobile app / 网站续借（已经续借过一次、或被别人预约了就续不了）。',
         links: [{ t: 'NLB 我的图书馆', u: 'https://www.nlb.gov.sg/mylibrary/' }] },
-      { id: 'p-freefall-setup', g: 'life', s: 'life', owner: '你', short: 'Freefall', dueText: '不急，想用语音操作电脑时再做', flag: '12-17 Claude 已安装',
-        title: '第一次打开 Freefall，授权并选用 ChatGPT 套餐',
-        desc: 'Freefall（语音操作电脑，开源的 Skydive 替代）12-17 已装在「应用程序」里，Claude 已用命令行测过能用。App 要你自己授权一次：① 打开 Freefall，按引导在 系统设置 → 隐私与安全性 里给它开 **屏幕录制、辅助功能、麦克风**，开完退出再打开一次。② 选模型时选 **Settings → Models → Use my ChatGPT plan**，走 Codex 的 Plus 额度，不要填 API key（填了会另外按量收费）。③ 想说中文：Settings → Voice 下载 `whisper:small`（约 250MB，在本机识别）。④ 先用 Dry-run 或 Guide 模式试；动手用 Background 模式（不抢鼠标）。按住 ⌃Space 说话，连按两次 Esc 全部停止。' },
 
       // ── 游戏：03 核心战斗（收尾）
       { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 验收搁置（2026-12-08）',
