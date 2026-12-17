@@ -116,7 +116,7 @@
         title: 'LONGMOTIVE R&D Engineer 面试',
         desc: '柔佛 Kempas 的数据中心建设公司，研发部 R&D Engineer，英文为主，也可能说中文。线下的话 13:00 前出发（周一下午关口可能堵），带护照、3 份英文简历、电脑（准备 Primoria 离线截图）。投递时填的期望是 RM 5K basic、1 月 25 日入职、需要公司办工作准证（应届生办 EP 有工作经验门槛，先在 WhatsApp 问 HR）。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
-      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', owner: '你', dueText: '日期待确认', flag: '资料已备好 · 等 HR 定时间',
+      { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料已备好 · 面试 PPT 制作中',
         title: '星织互娱 AI Agent 应用开发工程师 面试',
         desc: '广州的广告营销公司（BOSS 直聘），岗位接受应届生，9–14K。中文面试，可能有 Python/SQL 笔试或现场用 AI 工具做小任务。面试前两天看 01 号、04 号第 1–3 节（自己跑一遍报表代码）、05 号自测题。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
