@@ -92,7 +92,7 @@
         title: '注册国内求职平台',
         desc: '用国内手机号注册并实名：BOSS直聘、牛客网、实习僧、脉脉（手机装 App 最方便），小红书用现有账号。每个平台上传中文简历，意向填 AI 应用开发 / 全栈 / 后端，城市选广州、深圳、上海、杭州、南京、苏州。最高学历填 JCU 本科，不要用学信网的专科信息。登录后告诉 Claude。',
         links: [{ t: '平台清单和注意事项', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/国内求职平台.md' }] },
-      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet', 'd-getjobs'], flag: '已沟通 36 家 · 12-13 打满 30/30 · 招呼改为每条 ≤60 字、只讲 Primoria + NTU 荣誉 · 暂无回复',
+      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet', 'd-getjobs', 'd-game-mech-jobs'], flag: '已沟通 36 家 · 12-13 打满 30/30 · 招呼改为每条 ≤60 字、只讲 Primoria + NTU 荣誉 · 暂无回复',
         title: 'BOSS直聘：换成你的资料，主动打招呼',
         desc: 'Codex 先把朋友的资料换成你的：头像、个人优势、经历、项目、教育、两份中文简历附件，设好自定义招呼语。求职期望放宽：AI 应用 / 全栈 / 前端 / Python，全职 8-12K，另加一个实习期望。资料改好后才开始打招呼：只挑学历、经验、技能都符合的岗位（广州、深圳、上海、杭州、南京、苏州、北京），每个岗位再发一句针对职位描述的跟进。前几天每天最多 15 个，避免海外 IP 被限流。HR 要简历就发附件；问面试时间、要电话或微信、谈薪资的不回，记到 boss/inbox.md 由你处理。',
         links: [{ t: '打招呼记录', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/apply-log.json' }, { t: '待你回复的消息', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/inbox.md' }] },
@@ -368,6 +368,14 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
+      { id: 'd-game-mech-jobs', g: 'next', title: '游戏 / 机械岗位：挑哪些去 BOSS 打招呼',
+        q: '12-19 在 BOSS 上按游戏开发和机械相关软件搜了 2732 条，读了 99 个职位详情，挑出 55 个放在岗位筛选网站的「游戏 / 机械」页，每个都写了为什么适合你和要注意什么，已经过 AI 核对。最对口的是 **AI 做游戏**（TapTap、MiAO、深蓝互动和乐信圣文明确用 Godot）和 **AI 做 CAM**（巢匠科技，正好接上你的 CNC 编程实习）。缺口：没有 Unity / UE / C# 经验；简历现在只写 Primoria，投游戏岗前要加上诸界余烬，最好附录屏，不少岗位要作品集。打开方式：双击 `求职/岗位筛选/打开.command`，在卡片上点「想投 / 待定 / 不投」。',
+        opts: [
+          { v: '先投两组「最对口」', d: 'Claude 写一版加了诸界余烬的游戏向简历和每个岗位的招呼语，你确认后照现在的 BOSS 流程发' },
+          { v: '我在网站里逐个标完再投' },
+          { v: '先做诸界余烬的录屏，再投游戏岗', d: '机械岗不受影响，可以先投' }],
+        rec: '先投两组「最对口」',
+        links: [{ t: '岗位筛选网站', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/岗位筛选/打开.command' }] },
       { id: 'd-hackastone-ntu', g: 'life', title: 'HackaStone 的主办方：简历和资料里的「NTU 主办」要不要改',
         q: '简历、作品集和面试资料都写着「南洋理工大学（NTU）主办」，但比赛官网写的主办方是 Association of Global AI Technomics Education & Exchange，NTU 的蔡宜宇是三位总主席之一（另两位来自 NVIDIA 和荷兰 Windesheim 大学）。面试 PPT 上有入围名单的链接，面试官点开就能看到，所以 PPT 里没写主办方。口头可以说「国际 AI 教育黑客松，总主席来自 NTU」。',
         opts: [{ v: '改成「国际 AI 教育黑客松，总主席来自 NTU」', d: '简历、作品集和面试资料一起改' }, { v: '保持「NTU 主办」' }],
