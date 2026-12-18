@@ -92,7 +92,7 @@
         title: '注册国内求职平台',
         desc: '用国内手机号注册并实名：BOSS直聘、牛客网、实习僧、脉脉（手机装 App 最方便），小红书用现有账号。每个平台上传中文简历，意向填 AI 应用开发 / 全栈 / 后端，城市选广州、深圳、上海、杭州、南京、苏州。最高学历填 JCU 本科，不要用学信网的专科信息。登录后告诉 Claude。',
         links: [{ t: '平台清单和注意事项', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/国内求职平台.md' }] },
-      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet', 'd-getjobs', 'd-game-mech-jobs'], flag: '已沟通 36 家 · 12-13 打满 30/30 · 招呼改为每条 ≤60 字、只讲 Primoria + NTU 荣誉 · 暂无回复',
+      { id: 'p-job-boss', g: 'next', s: 'job', short: 'BOSS直聘', owner: 'Claude', dec: ['d-boss-greet', 'd-getjobs', 'd-site-1219-jobs'], flag: '已沟通 36 家 · 12-13 打满 30/30 · 招呼改为每条 ≤60 字、只讲 Primoria + NTU 荣誉 · 暂无回复',
         title: 'BOSS直聘：换成你的资料，主动打招呼',
         desc: 'Codex 先把朋友的资料换成你的：头像、个人优势、经历、项目、教育、两份中文简历附件，设好自定义招呼语。求职期望放宽：AI 应用 / 全栈 / 前端 / Python，全职 8-12K，另加一个实习期望。资料改好后才开始打招呼：只挑学历、经验、技能都符合的岗位（广州、深圳、上海、杭州、南京、苏州、北京），每个岗位再发一句针对职位描述的跟进。前几天每天最多 15 个，避免海外 IP 被限流。HR 要简历就发附件；问面试时间、要电话或微信、谈薪资的不回，记到 boss/inbox.md 由你处理。',
         links: [{ t: '打招呼记录', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/apply-log.json' }, { t: '待你回复的消息', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/中国/boss/inbox.md' }] },
@@ -124,6 +124,9 @@
         title: '星织互娱 AI Agent 应用开发工程师 面试',
         desc: '广州的广告营销公司（BOSS 直聘），岗位接受应届生，9–14K。中文面试，可能有 Python/SQL 笔试或现场用 AI 工具做小任务。面试前两天看 01 号、04 号第 1–3 节（自己跑一遍报表代码）、05 号自测题。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }, { t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
+      { id: 'p-job-game-later', g: 'next', s: 'job', short: '游戏岗', owner: 'Claude', due: '2027-01-19T15:15:00+08:00', dueText: '2027 年 1 月 19 日左右（按你说的「大概一个月」估的，可改）',
+        title: '诸界余烬 demo 做完后，重新搜游戏岗',
+        desc: '12-19 你定的：游戏岗先搁置，等 demo 做完再投。到时今天搜到的游戏岗多半已经下线，要重新在 BOSS 上搜；简历要加上诸界余烬，附一段录屏。demo 做完告诉 Claude 就行。' },
       { id: 'p-job-xinpoint', g: 'next', s: 'job', short: 'XIN POINT', owner: '你', flag: '12-10 已回 8 个问题 · 等 HR 安排面试',
         title: 'XIN POINT：等 HR 安排面试',
         desc: 'Agent Engineer（模具设计方向的 AI Agent）岗位。HR 12-10 上午发来 8 个面试前问题（国籍、所在地、年龄、语言、学历、入职时间、模具 Agent 经验、薪资和出差），你当天 13:39 已回复。' },
@@ -368,13 +371,13 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
-      { id: 'd-game-mech-jobs', g: 'next', title: '游戏 / 机械岗位：挑哪些去 BOSS 打招呼',
-        q: '12-19 在 BOSS 上按游戏开发和机械相关软件搜了 2732 条，读了 99 个职位详情，挑出 55 个放在岗位筛选网站的「游戏 / 机械」页，每个都写了为什么适合你和要注意什么，已经过 AI 核对。最对口的是 **AI 做游戏**（TapTap、MiAO、深蓝互动和乐信圣文明确用 Godot）和 **AI 做 CAM**（巢匠科技，正好接上你的 CNC 编程实习）。缺口：没有 Unity / UE / C# 经验；简历现在只写 Primoria，投游戏岗前要加上诸界余烬，最好附录屏，不少岗位要作品集。打开方式：双击 `求职/岗位筛选/打开.command`，在卡片上点「想投 / 待定 / 不投」。',
+      { id: 'd-site-1219-jobs', g: 'next', title: '岗位筛选网站 12-19 更新：先投哪些',
+        q: '按你 12-19 说的重新整理了岗位筛选网站。**国内**：只看全职、500 人以下的公司，游戏岗先搁置，写了 985 / QS 的直接跳过；在 BOSS 上搜了 1364 条，读了 140 个职位详情，挑出 34 个，分「最对口」「可以投」两档，每张卡写了为什么适合你和要注意什么，已经过 AI 核对。**新加坡 / 柔佛**：按你 JobStreet「已投递」页的最新状态整理，去掉了被拒和已下架的；还有 29 个要去公司官网投的岗位确认还在招、经验要求应届够得着。打开方式：双击 `求职/岗位筛选/打开.command`，在卡片上点「想投 / 待定 / 不投」。',
         opts: [
-          { v: '先投两组「最对口」', d: 'Claude 写一版加了诸界余烬的游戏向简历和每个岗位的招呼语，你确认后照现在的 BOSS 流程发' },
-          { v: '我在网站里逐个标完再投' },
-          { v: '先做诸界余烬的录屏，再投游戏岗', d: '机械岗不受影响，可以先投' }],
-        rec: '先投两组「最对口」',
+          { v: '先投国内「最对口」两组', d: 'Claude 按现在的 BOSS 招呼语写法给每个岗位写一条，你确认后再发；新加坡官网岗之后再说' },
+          { v: '我在网站里逐个标完再投', d: '国内和新加坡官网岗都按你标的「想投」来' },
+          { v: '国内和新加坡官网岗一起投' }],
+        rec: '先投国内「最对口」两组',
         links: [{ t: '岗位筛选网站', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/岗位筛选/打开.command' }] },
       { id: 'd-hackastone-ntu', g: 'life', title: 'HackaStone 的主办方：简历和资料里的「NTU 主办」要不要改',
         q: '简历、作品集和面试资料都写着「南洋理工大学（NTU）主办」，但比赛官网写的主办方是 Association of Global AI Technomics Education & Exchange，NTU 的蔡宜宇是三位总主席之一（另两位来自 NVIDIA 和荷兰 Windesheim 大学）。面试 PPT 上有入围名单的链接，面试官点开就能看到，所以 PPT 里没写主办方。口头可以说「国际 AI 教育黑客松，总主席来自 NTU」。',
