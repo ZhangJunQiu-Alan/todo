@@ -118,7 +118,7 @@
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
       { id: 'p-job-xingzhi-ppt', g: 'next', s: 'job', short: '练 PPT', owner: '你', due: '2026-12-18T09:30:00+08:00', dueText: '12 月 18 日（周五）上午，面试前', hot: true, flag: '演示已做好 · 每页讲稿在备注里',
         title: '星织面试前：用 PPT 完整排练一遍',
-        desc: '演示共 18 页：前 15 页主讲，约 10 分钟；后 3 页是附录（AI 短片、死锁、成本测算），问到再翻。每页下面的备注就是讲稿。重点练第 6–11 页的六个架构取舍：每页按「问题 → 其他做法 → 我的选择 → 代价」讲。线上面试的话先试一次共享屏幕，确认封面上的三个链接能点开；用浏览器全屏放映，导出成 PowerPoint 中文字体可能会变。',
+        desc: '演示共 15 页：前 12 页主讲，约 10 分钟；后 3 页是附录（AI 短片、死锁、成本测算），问到再翻。每页下面的备注就是讲稿。重点练第 4 页的 AI Agent 架构图和第 5–9 页的五个设计取舍，每个取舍按「问题 → 其他做法 → 我的选择 → 代价」讲。第 11 页「给星织的第一步」已按出海投放（Facebook、Google、TikTok、Pangle）改过。线上面试的话先试一次共享屏幕，确认封面上的三个链接能点开；用浏览器全屏放映，导出成 PowerPoint 中文字体可能会变。',
         links: [{ t: '面试 PPT', u: 'https://claude.ai/artifact/AVPQ4g3Bt1iRwFuZuAkwpp' }] },
       { id: 'p-job-xingzhi-iv', g: 'next', s: 'job', short: '星织面试', code: '面试', owner: '你', due: '2026-12-18T11:00:00+08:00', dueText: '2026 年 12 月 18 日（周五）11:00', hot: true, flag: '资料和面试 PPT 已做好', dec: ['d-hackastone-ntu'],
         title: '星织互娱 AI Agent 应用开发工程师 面试',
