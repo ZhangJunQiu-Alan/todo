@@ -498,6 +498,17 @@
         due: '2026-12-22T23:59:00+08:00',
         resolved: { choice: '改成无服务器（Vercel + Supabase）', note: '现在只当作品集，不打算上线；但整条使用链路必须跑通。全部交给 Claude 负责，改完再全面找 bug、提前修复。', date: '2026-12-16' },
         links: [{ t: '无服务器改造方案', f: '/Users/zhangjunqiu/Documents/Project/Primoria/docs/Serverless改造方案.md' }, { t: '待办：Hostinger 付款', a: '#task-p-gmail-pay' }] },
+      { id: 'd-novel-skill', g: 'life', title: '小说项目：写作 skill 用哪个方案（任务 1）',
+        q: 'Claude 核对了 GitHub 上 6 个网文写作项目（找到 4 个，另 2 个找不到或对不上），结论写在 `工作台/skill评估/对比表.md`。现成项目强在长篇记忆，人物弧光、去 AI 味和笔风都偏弱；装插件会带进别人的目录结构、钩子和文风倾向。定了才能进任务 2（建文件夹）。另外三件小事一起定：人物塑造 skill 单独还是合并；吸收写法时是否一律用自己的话重写；`~/skill-research/` 里的克隆仓库删还是留。',
+        opts: [
+          { v: 'A：全部自建，不装插件', d: '1 个主写作 skill + 1 个人物塑造 skill；长篇记忆先用 Markdown 知识库；现成项目只学写法。' },
+          { v: 'B：12 个独立 skill', d: '分工最细，但触发会互相抢，和“只保留 1 个”冲突。' },
+          { v: 'C：Webnovel Writer 管记忆 + 自建写作 skill', d: '要 pip 装依赖、有 3 个钩子、会自动 git init，目录和流程要改。GPL-3.0。' },
+          { v: 'C′：Oh Story 管记忆 + 自建写作 skill', d: 'MIT、Node 零依赖；全局装 14 个 skill（含复用 Chrome 登录态的功能），每天联网查更新。' },
+          { v: '其他（写在下面）' },
+        ],
+        rec: 'A：全部自建，不装插件',
+        links: [{ t: 'skill 对比表', f: '/Users/zhangjunqiu/Desktop/小说/工作台/skill评估/对比表.md' }] },
     ],
   };
 })();
