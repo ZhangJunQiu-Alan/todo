@@ -508,6 +508,7 @@
           { v: '其他（写在下面）' },
         ],
         rec: 'A：全部自建，不装插件',
+        resolved: { choice: 'A：全部自建，不装插件', note: '人物塑造 skill 单独的；吸收写法一律用自己的话重写；克隆仓库先留着。动作的正面例子其实还可以。', date: '2026-12-19' },
         links: [{ t: 'skill 对比表', f: '/Users/zhangjunqiu/Desktop/小说/工作台/skill评估/对比表.md' }] },
     ],
   };
