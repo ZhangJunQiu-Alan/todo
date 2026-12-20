@@ -116,7 +116,7 @@
         title: '面试复习：工程基本功 + 准备出发',
         desc: '06 号（Git、Linux、部署）、05 号（SQL）；07 号追问过一遍。线下面试的话：今天填马来西亚入境卡 MDAC（抵达前 3 天内在线填，免费），准备衣服、打印 3 份英文简历、检查护照。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
-      { id: 'p-job-longmotive-form', g: 'next', s: 'job', short: '交申请表', owner: '你', due: '2026-12-21T15:00:00+08:00', dueText: '12 月 21 日（周一）15:00 前（面试前 1 小时）', hot: true,
+      { id: 'p-job-longmotive-form', g: 'next', s: 'job', short: '交申请表', owner: '你', due: '2026-12-21T15:00:00+08:00', dueText: '12 月 21 日（周一）15:00 前（面试前 1 小时）', hot: true, flag: 'HR 12-20 通知 · 申请表 + 证书 + 护照 + 工资单',
         title: 'LONGMOTIVE：填申请表，连同材料交给 HR',
         desc: 'HR 要求面试前至少 1 小时交回：填好的 job application form，加三样材料：① 学历证书或成绩单（还没拿到学位证就交成绩单或在读证明）；② IC——你是外国人，交**护照照片页**；③ 最近一份工资单——你还没有全职工作，跟 HR 说明没有即可。证件照片先加水印「仅供 LONGMOTIVE 求职使用 + 日期」。还没收到申请表就先问 HR 要；表格要填的个人信息让 Claude 帮你填。',
         links: [{ t: '面试准备资料', f: '/Users/zhangjunqiu/Desktop/知行合一/求职/面试准备/site/index.html' }] },
