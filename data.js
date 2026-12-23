@@ -256,7 +256,7 @@
         links: [{ t: 'Hostinger hPanel 账单', u: 'https://hpanel.hostinger.com/billings' }] },
       { id: 'p-longbridge-id', g: 'life', s: 'life', owner: '你', short: '长桥证件', dueText: '尽快', flag: '12-24 查 Gmail 发现',
         title: '长桥证券：更新身份证件信息',
-        desc: '12-23 长桥发邮件要求更新证件信息，不更新账户权限可能受限。直接打开长桥 App 操作，不要点邮件里的链接。' },
+        desc: '12-23 长桥发邮件要求更新证件信息，不更新账户权限可能受限。直接打开长桥 App 操作，不要点邮件里的链接。12-24 Claude 已发邮件问客服：现在有没有限制、到期后还能不能卖出和提现、要交哪些文件，等回复。急的话打客服 +65 6330 3030。' },
 
       // ── 游戏：03 核心战斗（收尾）
       { id: 'g-swweapons', g: 'game', s: 'g-s03', title: '剑士 11 把武器的 3D 模型（连刀鞘）', owner: '你', flag: '① 验收搁置（2026-12-08）',
