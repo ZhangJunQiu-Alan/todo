@@ -261,7 +261,7 @@
         title: '在安卓手机上装《山河同契》试玩版，玩一轮',
         desc: '把 `build/shanhe.apk` 传到手机安装；手机和电脑连**同一个 Wi-Fi**，电脑上的游戏服务器要开着。12-25 服务器已换成新版（旧存档保留），安装包也已更新，要装**新的**这个；电脑换了 Wi-Fi 连不上时告诉 Claude。重点看：手感和流畅度、发热、声音，新的战斗和结算，还有大地图的新玩法：屯田、分城营寨、攻城四步、天下大势、沙盘推演。进游戏后允许通知，试试锁屏后能不能收到营建完工和敌军来犯的提醒。屏幕方向已定：先做好竖屏，横屏以后分批支持。',
         links: [{ t: 'GitHub 仓库', u: 'https://github.com/ZhangJunQiu-Alan/shanhe-tongqi' }, { t: '安装包', f: '/Users/zhangjunqiu/Desktop/SLG/build/shanhe.apk' }] },
-      { id: 'p-slg-cloud', g: 'life', s: 'life', short: 'SLG 服务器', owner: '你', dueText: '日期待确认',
+      { id: 'p-slg-cloud', g: 'life', s: 'life', short: 'SLG 服务器', owner: '你', dec: ['d-slg-hosting'], dueText: '日期待确认',
         title: '注册 Oracle Cloud 免费服务器，给《山河同契》用',
         desc: '要验证手机和信用卡（免费额度内不扣费），只能本人做。先确认自己没注册过，每人只能有一个免费账号。第一页填开票国家、姓名、邮箱，邮件里的验证链接 30 分钟内有效；虚拟卡、预付卡和要输密码的借记卡不收。选主区域时如果没有新加坡，**先停下来**告诉 Claude。主区域选定后不能改：面向东南亚选新加坡，面向欧美选美国阿什本或德国法兰克福。建一台 2 核 12 GB 的 Ampere A1（Ubuntu 24.04），下载私钥，在安全列表放行 TCP 80 和 443。做完告诉 Claude 公网地址和私钥放在哪，其余安装由 Claude 来做。步骤见仓库里的 `docs/DEPLOY.md`。',
         links: [{ t: '注册页', u: 'https://signup.cloud.oracle.com/' }, { t: 'Oracle Cloud Free', u: 'https://www.oracle.com/cloud/free/' }, { t: '部署说明', u: 'https://github.com/ZhangJunQiu-Alan/shanhe-tongqi/blob/main/docs/DEPLOY.md' }] },
@@ -388,6 +388,14 @@
 
     // kind: decide = 要你拍板；confirm = 要你查到后填
     decisions: [
+      { id: 'd-slg-hosting', g: 'life', title: '《山河同契》服务器放哪：Oracle 注册报错后怎么办',
+        q: '12-25 注册 Oracle 免费服务器时，卡已验证通过，但最后创建账户报错。Supabase 不适合直接放这个游戏：服务器要一直运行，每 0.25 秒结算一次行军和战斗，Supabase 函数免费档最长 150 秒就停，搬过去等于重写后端。租一台小服务器，现有部署脚本可以直接用。',
+        opts: [
+          { v: '再试一次 Oracle，不行就租新加坡小服务器', d: '关掉 VPN、用无痕窗口、账单地址和银行一致，只试一次' },
+          { v: '直接租新加坡小服务器', d: '1 GB 内存起步，按月付，随时可停' },
+          { v: '先不上云，继续用电脑同 Wi-Fi 试玩', d: '不花钱，但外面的人连不进来' }],
+        rec: '再试一次 Oracle，不行就租新加坡小服务器',
+        links: [{ t: '待办：注册 Oracle', a: '#task-p-slg-cloud' }] },
       { id: 'd-site-1219-jobs', g: 'next', title: '岗位筛选网站 12-19 更新：先投哪些',
         q: '按你 12-19 说的重新整理了岗位筛选网站。**国内**：只看全职、500 人以下的公司，游戏岗先搁置，写了 985 / QS 的直接跳过；在 BOSS 上搜了 1364 条，读了 140 个职位详情，挑出 34 个，分「最对口」「可以投」两档，每张卡写了为什么适合你和要注意什么，已经过 AI 核对。**新加坡 / 柔佛**：按你 JobStreet「已投递」页的最新状态整理，去掉了被拒和已下架的；还有 29 个要去公司官网投的岗位确认还在招、经验要求应届够得着。打开方式：双击 `求职/岗位筛选/打开.command`，在卡片上点「想投 / 待定 / 不投」。',
         opts: [
